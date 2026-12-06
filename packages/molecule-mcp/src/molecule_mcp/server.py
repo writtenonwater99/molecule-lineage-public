@@ -26,7 +26,7 @@ def _commercial_feed(reason: str) -> dict[str, str]:
         "scope": "starter_snapshot",
         "upgrade_url": UPGRADE_URL,
         "detail": f"{reason} Subscribe to the full rights-cleared commercial snapshot "
-        f"(46,500+ benchmarked NDCs, 850,000+ dated CMS NADAC intervals, 38 Parquet views, "
+        f"(39,000+ benchmarked NDCs, 820,000+ dated CMS NADAC intervals, 38 Parquet views, "
         f"and 2,500+ ingredient JSON documents) at {UPGRADE_URL}.",
     }
 
@@ -449,37 +449,82 @@ class Tools:
         return hydrate_purple_book(self.purple_csv, bla_no)
 
 
-_S = {"type": "string"}
+READ_ONLY_ANNOTATIONS: dict[str, bool] = {
+    "readOnlyHint": True,
+    "destructiveHint": False,
+    "idempotentHint": True,
+    "openWorldHint": False,
+}
+_NDC_PROP: dict[str, Any] = {
+    "type": "string",
+    "description": "US package National Drug Code (NDC) string, 10 or 11 digits, hyphenated "
+    '(e.g. "00003-0894-21" or "3-0894-21") or plain 11-digit ("00003089421").',
+}
 TOOL_SPECS: list[dict[str, Any]] = [
     {
         "name": "resolve_ndc",
         "description": "Resolve an NDC (10 or 11 digits, hyphenated or not) to its package, "
         "version and ingredient. Returns status not_found/unresolved instead of guessing.",
-        "inputSchema": {"type": "object", "properties": {"ndc": _S}, "required": ["ndc"]},
+        "annotations": READ_ONLY_ANNOTATIONS,
+        "inputSchema": {
+            "type": "object",
+            "properties": {"ndc": _NDC_PROP},
+            "required": ["ndc"],
+            "additionalProperties": False,
+        },
     },
     {
         "name": "find_drug",
         "description": "Find ingredients by name, slug or printed brand/label name (exact, prefix "
         "or substring match only; no fuzzy guesses).",
+        "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
             "type": "object",
-            "properties": {"query": _S, "limit": {"type": "integer", "minimum": 1}},
+            "properties": {
+                "query": {
+                    "type": "string",
+                    "description": "Ingredient name, URL slug or FDA-listed brand/label name "
+                    '(at least 2 characters, e.g. "apixaban" or "Eliquis").',
+                },
+                "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Maximum number of matching ingredients to return (default 10).",
+                },
+            },
             "required": ["query"],
+            "additionalProperties": False,
         },
     },
     {
         "name": "get_equivalents",
         "description": "Orange Book A-rated therapeutic equivalents of the product behind an NDC.",
-        "inputSchema": {"type": "object", "properties": {"ndc": _S}, "required": ["ndc"]},
+        "annotations": READ_ONLY_ANNOTATIONS,
+        "inputSchema": {
+            "type": "object",
+            "properties": {"ndc": _NDC_PROP},
+            "required": ["ndc"],
+            "additionalProperties": False,
+        },
     },
     {
         "name": "get_price",
         "description": "The CMS NADAC per-unit rate of an NDC in effect on a date (default: the "
         "snapshot's newest published week), with its citation.",
+        "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
             "type": "object",
-            "properties": {"ndc": _S, "as_of": {"type": "string", "format": "date"}},
+            "properties": {
+                "ndc": _NDC_PROP,
+                "as_of": {
+                    "type": "string",
+                    "format": "date",
+                    "description": "Optional ISO-8601 date (YYYY-MM-DD) for historical NADAC "
+                    "lookup; defaults to the snapshot's newest published week.",
+                },
+            },
             "required": ["ndc"],
+            "additionalProperties": False,
         },
     },
     {
@@ -487,24 +532,49 @@ TOOL_SPECS: list[dict[str, Any]] = [
         "description": "Dated changes for an NDC (NADAC rate, shortage, package, IRA) or an "
         "ingredient id ing_... (approvals, TE codes, patents, exclusivities, products) in "
         "[since, until].",
+        "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
             "type": "object",
             "properties": {
-                "id": _S,
-                "since": {"type": "string", "format": "date"},
-                "until": {"type": "string", "format": "date"},
+                "id": {
+                    "type": "string",
+                    "description": "US package NDC string (10 or 11 digits) or Molecule "
+                    'ingredient identifier ("ing_...").',
+                },
+                "since": {
+                    "type": "string",
+                    "format": "date",
+                    "description": "Inclusive start date (YYYY-MM-DD) of the change window.",
+                },
+                "until": {
+                    "type": "string",
+                    "format": "date",
+                    "description": "Optional inclusive end date (YYYY-MM-DD) of the change window.",
+                },
             },
             "required": ["id", "since"],
+            "additionalProperties": False,
         },
     },
     {
         "name": "cite_fact",
         "description": "Source file, row and occurrence of a fact (fact_table + fact_id from any "
         "answer's citations).",
+        "annotations": READ_ONLY_ANNOTATIONS,
         "inputSchema": {
             "type": "object",
-            "properties": {"fact_table": _S, "fact_id": _S},
+            "properties": {
+                "fact_table": {
+                    "type": "string",
+                    "description": 'Fact table name from a response citation (e.g. "nadac_run").',
+                },
+                "fact_id": {
+                    "type": "string",
+                    "description": "Fact identifier from a response citation.",
+                },
+            },
             "required": ["fact_table", "fact_id"],
+            "additionalProperties": False,
         },
     },
 ]
@@ -512,7 +582,19 @@ PURPLE_SPEC: dict[str, Any] = {
     "name": "hydrate_purple_book",
     "description": "Rows for one BLA from the user's own local FDA Purple Book CSV (configured at "
     "server start; Purple Book data is never in the API snapshot).",
-    "inputSchema": {"type": "object", "properties": {"bla_no": _S}, "required": ["bla_no"]},
+    "annotations": READ_ONLY_ANNOTATIONS,
+    "inputSchema": {
+        "type": "object",
+        "properties": {
+            "bla_no": {
+                "type": "string",
+                "description": "Biologics License Application number "
+                '(e.g. "761052" or "BLA 761052").',
+            }
+        },
+        "required": ["bla_no"],
+        "additionalProperties": False,
+    },
 }
 
 

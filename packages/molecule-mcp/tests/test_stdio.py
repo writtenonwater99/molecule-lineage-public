@@ -84,6 +84,11 @@ def test_stdio_protocol_and_all_tools(starter: Path, tmp_path: Path) -> None:
     assert responses[0]["result"]["protocolVersion"] == "2025-06-18"
     assert responses[0]["result"]["serverInfo"]["name"] == "molecule-mcp"
     assert {spec["name"] for spec in responses[1]["result"]["tools"]} == calls.keys()
+    for spec in responses[1]["result"]["tools"]:
+        assert spec["annotations"]["readOnlyHint"] is True
+        assert spec["inputSchema"]["additionalProperties"] is False
+        for prop in spec["inputSchema"]["properties"].values():
+            assert isinstance(prop.get("description"), str) and len(prop["description"]) >= 20
     assert responses[2] == [{"jsonrpc": "2.0", "id": 3, "result": {}}]
     answers = {}
     for name, response in zip(calls, responses[3:-2], strict=True):
@@ -144,7 +149,7 @@ def test_starter_unresolved_pointers(starter: Path) -> None:
         "scope": "starter_snapshot",
         "upgrade_url": "https://moleculelineage.com/data/",
         "detail": "This NDC is outside the local starter snapshot. Subscribe to the full "
-        "rights-cleared commercial snapshot (46,500+ benchmarked NDCs, 850,000+ dated CMS "
+        "rights-cleared commercial snapshot (39,000+ benchmarked NDCs, 820,000+ dated CMS "
         "NADAC intervals, 38 Parquet views, and 2,500+ ingredient JSON documents) at "
         "https://moleculelineage.com/data/.",
     }
