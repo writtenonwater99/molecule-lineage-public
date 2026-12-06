@@ -31,9 +31,43 @@ def api_dir_default() -> Path:
     return Path(override).expanduser() if override else default_snapshot()
 
 
+_MAX_KEY_FILE_BYTES = 4096
+
+
 def _configured_api_key(explicit: str | None) -> str:
     return (
         explicit or os.environ.get("MOLECULE_API_KEY") or os.environ.get("MOLECULE_LICENSE_KEY", "")
+    )
+
+
+def _read_key_file(path: Path) -> str:
+    """Read an access key from a file so it never appears in the process argument list."""
+    with path.expanduser().open("rb") as file:
+        raw = file.read(_MAX_KEY_FILE_BYTES + 1)
+    if len(raw) > _MAX_KEY_FILE_BYTES:
+        raise ValueError(f"--api-key-file {path} is larger than {_MAX_KEY_FILE_BYTES} bytes")
+    key = raw.decode("utf-8").strip()
+    if not key or any(char.isspace() for char in key):
+        raise ValueError(f"--api-key-file {path} must hold exactly one access key")
+    return key
+
+
+def _args_api_key(args: argparse.Namespace) -> str | None:
+    key_file: Path | None = getattr(args, "api_key_file", None)
+    if key_file is not None:
+        return _read_key_file(key_file)
+    explicit: str | None = args.license_key
+    return explicit
+
+
+def _add_key_options(parser: argparse.ArgumentParser, help_text: str) -> None:
+    keys = parser.add_mutually_exclusive_group()
+    keys.add_argument("--api-key", "--license-key", dest="license_key", help=help_text)
+    keys.add_argument(
+        "--api-key-file",
+        type=Path,
+        metavar="PATH",
+        help="Read the access key from PATH (keeps it out of the process argument list)",
     )
 
 
@@ -72,12 +106,7 @@ def _parser() -> argparse.ArgumentParser:
         const=REMOTE_ENDPOINT,
         help=f"Relay to the hosted endpoint (default: {REMOTE_ENDPOINT})",
     )
-    serve.add_argument(
-        "--api-key",
-        "--license-key",
-        dest="license_key",
-        help="Hosted access key (or set MOLECULE_API_KEY / MOLECULE_LICENSE_KEY)",
-    )
+    _add_key_options(serve, "Hosted access key (or set MOLECULE_API_KEY / MOLECULE_LICENSE_KEY)")
     serve.add_argument("--purple-csv", type=Path, help="Enable lookup from your local FDA CSV")
 
     fetch = sub.add_parser(
@@ -92,11 +121,8 @@ def _parser() -> argparse.ArgumentParser:
     )
 
     sync = sub.add_parser("sync-commercial", help="Download and verify the licensed snapshot")
-    sync.add_argument(
-        "--api-key",
-        "--license-key",
-        dest="license_key",
-        help="Commercial Data Feed key (or set MOLECULE_API_KEY / MOLECULE_LICENSE_KEY)",
+    _add_key_options(
+        sync, "Commercial Data Feed key (or set MOLECULE_API_KEY / MOLECULE_LICENSE_KEY)"
     )
     sync.add_argument("--dest", type=Path, default=default_snapshot())
     sync.add_argument("--endpoint", default=COMMERCIAL_ENDPOINT)
@@ -145,11 +171,11 @@ def _serve(args: argparse.Namespace) -> None:
 
         if args.purple_csv is not None:
             raise ValueError("--purple-csv requires a local --snapshot-dir")
-        key = _configured_api_key(args.license_key)
+        key = _configured_api_key(_args_api_key(args))
         serve_remote(sys.stdin, sys.stdout, args.remote or REMOTE_ENDPOINT, key)
         return
-    if args.license_key is not None:
-        raise ValueError("--api-key / --license-key is only used in hosted mode")
+    if args.license_key is not None or args.api_key_file is not None:
+        raise ValueError("--api-key / --api-key-file is only used in hosted mode")
 
     from .server import Server, Tools
     from .snapshot import ApiDirBackend, SnapshotError
@@ -208,7 +234,7 @@ def main(argv: list[str] | None = None) -> int:
             from .transfer import sync_commercial
 
             dest = args.dest.expanduser()
-            key = _configured_api_key(args.license_key)
+            key = _configured_api_key(_args_api_key(args))
             release = sync_commercial(dest, args.endpoint, key)
             print(f"Installed commercial snapshot {release} at {dest}")
     except (OSError, ValueError) as exc:

@@ -77,11 +77,51 @@ def parse_receipt(token: str) -> tuple[str, str, bytes, bytes] | None:
     return digest, signature, digest_bytes, sig_bytes
 
 
+_JSONRPC_ENVELOPE_KEYS = frozenset({"jsonrpc", "id", "result"})
+_TOOL_RESULT_KEYS = frozenset({"structuredContent", "content", "isError"})
+
+
+def _same_canonical(left: object, right: object) -> bool:
+    try:
+        return canonical_json(left) == canonical_json(right)
+    except (TypeError, ValueError):
+        return False
+
+
 def _unwrap_payload(doc: Any) -> dict[str, Any] | None:
+    """Unwrap a JSON-RPC response and/or MCP tool result down to the signed body.
+
+    Wrappers are strict (CWE-347), matching /api/mcp: a JSON-RPC envelope may carry only
+    jsonrpc/id/result, a tool result only structuredContent/content/isError, and a `content`
+    mirror must be exactly one text item whose JSON is canonically identical to
+    structuredContent. Anything else is refused (None).
+    """
     d = doc
     if isinstance(d, dict) and isinstance(d.get("result"), dict):
+        if not d.keys() <= _JSONRPC_ENVELOPE_KEYS:
+            return None
         d = d["result"]
     if isinstance(d, dict) and isinstance(d.get("structuredContent"), dict):
+        if not d.keys() <= _TOOL_RESULT_KEYS:
+            return None
+        if "isError" in d and d["isError"] is not False:
+            return None
+        if "content" in d:
+            content = d["content"]
+            if (
+                not isinstance(content, list)
+                or len(content) != 1
+                or not isinstance(content[0], dict)
+                or content[0].get("type") != "text"
+                or not isinstance(content[0].get("text"), str)
+            ):
+                return None
+            try:
+                mirrored = json.loads(content[0]["text"])
+            except (ValueError, RecursionError):
+                return None
+            if not _same_canonical(mirrored, d["structuredContent"]):
+                return None
         d = d["structuredContent"]
     return d if isinstance(d, dict) else None
 
@@ -123,6 +163,7 @@ def verify_receipt(
             "signature_verified": False,
             "digest_verified": False,
             "payload_provided": payload_provided,
+            "payload_verified": False,
             "receipt_digest": None,
         }
     digest, _signature, _digest_bytes, sig_bytes = parsed
@@ -150,6 +191,7 @@ def verify_receipt(
             "signature_verified": signature_verified,
             "digest_verified": False,
             "payload_provided": False,
+            "payload_verified": False,
             "receipt_digest": digest,
         }
 
@@ -157,7 +199,7 @@ def verify_receipt(
     if isinstance(payload, str):
         try:
             doc = json.loads(payload)
-        except ValueError:
+        except (ValueError, RecursionError):
             return {
                 "status": "malformed",
                 "valid": False,
@@ -165,6 +207,7 @@ def verify_receipt(
                 "signature_verified": signature_verified,
                 "digest_verified": False,
                 "payload_provided": True,
+                "payload_verified": False,
                 "receipt_digest": digest,
             }
     elif isinstance(payload, Mapping):
@@ -179,6 +222,7 @@ def verify_receipt(
             "signature_verified": signature_verified,
             "digest_verified": False,
             "payload_provided": True,
+            "payload_verified": False,
             "receipt_digest": digest,
         }
 
@@ -194,6 +238,7 @@ def verify_receipt(
                 "signature_verified": signature_verified,
                 "digest_verified": False,
                 "payload_provided": True,
+                "payload_verified": False,
                 "receipt_digest": digest,
             }
         if computed_digest == digest:
@@ -212,16 +257,22 @@ def verify_receipt(
         status = "digest_verified" if digest_verified else "payload_mismatch"
         valid = False
 
-    return {
+    outcome: dict[str, Any] = {
         "status": status,
         "valid": valid,
         "format_valid": True,
         "signature_verified": signature_verified,
         "digest_verified": digest_verified,
         "payload_provided": True,
+        # True only when the signature was checked and the payload digest matched.
+        "payload_verified": valid,
         "receipt_digest": digest,
         "computed_digest": computed_digest,
     }
+    given = _unwrap_payload(doc)
+    if given is not None and "issued_at" in given:
+        outcome["unsigned_fields"] = list(_UNSIGNED_FIELDS)
+    return outcome
 
 
 def safe_path(value: str) -> str:

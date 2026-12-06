@@ -1,4 +1,3 @@
-# ruff: noqa: S101
 from __future__ import annotations
 
 import io
@@ -257,3 +256,90 @@ def test_fetch_starter_gracefully_retires_default_and_410_url(
         assert main(["fetch-starter", "--dest", str(dest), "--url", f"{url}/gone.tar.gz"]) == 1
     assert "HTTP 410 Gone" in capsys.readouterr().err
     assert not dest.exists()
+
+
+def _gate_with(starter: Path, **extra: object) -> bytes:
+    gated = json.loads((starter / "manifest.json").read_text())
+    gated.update(extra)
+    return json.dumps(gated).encode()
+
+
+def test_sync_refuses_artifact_urls_outside_the_manifest_origin(
+    starter: Path,
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    dest = tmp_path / "feed"
+    body = (starter / "index" / "drugs.json").read_bytes()
+    with server({"/x": (200, body, {})}) as (other, other_visits):
+        for extra in (
+            {"artifacts": [{"path": "index/drugs.json", "url": other + "/x"}]},
+            {"sha256sums_url": other + "/x"},
+            {"artifacts": {"index/drugs.json": "https://elsewhere.example/x"}},
+        ):
+            routes = _commercial(starter)
+            routes[_GATE] = (200, _gate_with(starter, **extra), {})
+            with server(routes, needs_auth=True) as (url, visits):
+                code = main(
+                    [
+                        "sync-commercial",
+                        "--dest",
+                        str(dest),
+                        "--endpoint",
+                        url + _GATE,
+                        "--license-key",
+                        _TEST_KEY,
+                    ]
+                )
+            assert code == 1
+            assert "outside the manifest origin" in capsys.readouterr().err
+            assert [path for path, _ in visits] == [_GATE]
+    assert other_visits == []
+    assert not dest.exists()
+
+
+def test_downloads_stop_at_the_file_and_total_byte_caps(starter: Path, tmp_path: Path) -> None:
+    from molecule_mcp.transfer import (
+        MAX_SINGLE_FILE_BYTES,
+        MAX_TOTAL_SYNC_BYTES,
+        Downloader,
+        TransferError,
+    )
+
+    assert MAX_SINGLE_FILE_BYTES == 512 * 1024 * 1024
+    assert MAX_TOTAL_SYNC_BYTES == 8 * 1024 * 1024 * 1024
+    with server({"/big": (200, b"x" * 4096, {})}) as (url, _):
+        with pytest.raises(TransferError, match="larger than"):
+            Downloader(url, max_file_bytes=1024).get(url + "/big", tmp_path / "a", "big")
+        client = Downloader(url, max_total_bytes=6000)
+        client.get(url + "/big", tmp_path / "b", "big")
+        with pytest.raises(TransferError, match="in total"):
+            client.get(url + "/big", tmp_path / "c", "big")
+
+
+def test_sync_reads_the_key_from_api_key_file(starter: Path, tmp_path: Path) -> None:
+    key_file = tmp_path / "key"
+    key_file.write_text(_TEST_KEY + "\n", encoding="utf-8")
+    with server(_commercial(starter), needs_auth=True) as (url, visits):
+        assert (
+            main(
+                [
+                    "sync-commercial",
+                    "--dest",
+                    str(tmp_path / "feed"),
+                    "--endpoint",
+                    url + _GATE,
+                    "--api-key-file",
+                    str(key_file),
+                ]
+            )
+            == 0
+        )
+    assert all(auth == f"Bearer {_TEST_KEY}" for _, auth in visits)
+    key_file.write_text("two keys\n", encoding="utf-8")
+    assert (
+        main(["sync-commercial", "--dest", str(tmp_path / "x"), "--api-key-file", str(key_file)])
+        == 1
+    )
+    with pytest.raises(SystemExit):
+        main(["sync-commercial", "--api-key", _TEST_KEY, "--api-key-file", str(key_file)])

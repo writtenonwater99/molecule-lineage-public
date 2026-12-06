@@ -1,4 +1,3 @@
-# ruff: noqa: S101
 from __future__ import annotations
 
 import json
@@ -198,3 +197,12 @@ def test_remote_rejects_cleartext_and_does_not_follow_redirects(
     assert main(["serve", "--remote"]) == 0
     answer = json.loads(capsys.readouterr().out)
     assert answer["id"] == 7 and answer["error"]["message"] == "Molecule endpoint returned HTTP 302"
+
+
+def test_remote_refuses_deep_nesting_without_crashing() -> None:
+    out = StringIO()
+    deep = "[" * 100_000 + "]" * 100_000 + "\n"
+    remote.serve_remote(StringIO(deep), out, REMOTE_ENDPOINT)
+    (got,) = [json.loads(line) for line in out.getvalue().splitlines()]
+    assert got["error"]["code"] == -32700
+    assert remote.MAX_STDIO_LINE_BYTES == 1_048_576

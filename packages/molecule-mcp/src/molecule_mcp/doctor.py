@@ -18,7 +18,7 @@ def check_rights(root: Path, manifest: JsonObject) -> None:
         raise ValueError("manifest does not record a passed API rights check")
     views = manifest.get("views", {})
     if not isinstance(views, dict):
-        raise ValueError("manifest views are invalid")
+        raise ValueError("manifest views are invalid")  # noqa: TRY004 - callers catch ValueError
     for name, fields in views.items():
         columns = fields.get("columns", []) if isinstance(fields, dict) else None
         if not isinstance(columns, list) or not all(isinstance(col, str) for col in columns):

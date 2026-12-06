@@ -58,7 +58,7 @@ For commercial access, attach `Authorization: Bearer mlin_lic_v1...` to each `PO
 
 ## Optional stdio-to-HTTPS bridge (`molecule-mcp`)
 
-For MCP clients that only launch a local stdio process, install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run `molecule-mcp` (or `molecule-mcp serve`). With zero local snapshot configured, `molecule-mcp` acts as a zero-dependency stdio-to-HTTPS bridge to `https://moleculelineage.com/api/mcp`, sending `User-Agent: molecule-client/1.0` and forwarding `MOLECULE_API_KEY` (or `MOLECULE_LICENSE_KEY` / `--api-key`) as `Authorization: Bearer ...` when set.
+For MCP clients that only launch a local stdio process, install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run `molecule-mcp` (or `molecule-mcp serve`). With zero local snapshot configured, `molecule-mcp` acts as a zero-dependency stdio-to-HTTPS bridge to `https://moleculelineage.com/api/mcp`, sending `User-Agent: molecule-client/1.0` and forwarding `MOLECULE_API_KEY` (or `MOLECULE_LICENSE_KEY` / `--api-key`, or `--api-key-file PATH` to keep the key out of the process list) as `Authorization: Bearer ...` when set.
 
 ```json
 {

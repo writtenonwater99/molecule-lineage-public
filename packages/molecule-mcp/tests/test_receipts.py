@@ -1,4 +1,3 @@
-# ruff: noqa: S101
 from __future__ import annotations
 
 import json
@@ -15,7 +14,7 @@ from molecule_mcp import (
 from molecule_mcp.cli import main
 
 # Fixed cross-language vectors matching ops/cloudflare/mcp-edge.test.mjs
-_RECEIPT_SECRET = "local synthetic receipt key for tests only"  # noqa: S105
+_RECEIPT_SECRET = "local synthetic receipt key for tests only"
 _COMMITMENT_VECTOR: dict[str, Any] = {
     "outcomes": [
         {
@@ -83,6 +82,51 @@ def test_commitment_hmac_and_signed_payload_match_edge_vectors() -> None:
     assert mismatch["valid"] is False
     assert mismatch["signature_verified"] is True
     assert mismatch["digest_verified"] is False
+
+
+def test_receipt_refuses_signature_wrapping() -> None:
+    receipt = _COMMITMENT_VECTOR["receipt"]
+    stamped = {**_COMMITMENT_VECTOR, "issued_at": "2026-12-06T00:00:00.000Z"}
+    tool_result: dict[str, Any] = {
+        "structuredContent": stamped,
+        "content": [{"type": "text", "text": json.dumps(stamped)}],
+        "isError": False,
+    }
+    envelope = {"jsonrpc": "2.0", "id": 7, "result": tool_result}
+    for good in (tool_result, envelope, json.dumps(envelope)):
+        res = verify_receipt(receipt, good, secret=_RECEIPT_SECRET)
+        assert res["status"] == "verified"
+        assert res["payload_verified"] is True
+        assert res["unsigned_fields"] == ["receipt", "issued_at"]
+
+    forged_text = json.dumps({**stamped, "question_fit": {"total_inputs": 9}})
+    refused: list[dict[str, Any]] = [
+        {**envelope, "result": {**tool_result, "content": [{"type": "text", "text": forged_text}]}},
+        {**tool_result, "content": [{"type": "text", "text": forged_text}]},
+        {**tool_result, "content": [*tool_result["content"], {"type": "text", "text": "note"}]},
+        {**tool_result, "content": [{"type": "image", "text": json.dumps(stamped)}]},
+        {**tool_result, "content": [{"type": "text", "text": "{not json"}]},
+        {**tool_result, "content": {"type": "text", "text": json.dumps(stamped)}},
+        {**tool_result, "forged_note": "FDA approved for all uses"},
+        {**tool_result, "isError": True},
+        {**envelope, "forged_note": "FDA approved for all uses"},
+        {**envelope, "error": {"code": 1}},
+    ]
+    for payload in refused:
+        for form in (payload, json.dumps(payload)):
+            res = verify_receipt(receipt, form, secret=_RECEIPT_SECRET)
+            assert res["valid"] is False, payload
+            assert res["digest_verified"] is False
+            assert res["payload_verified"] is False
+            assert res["signature_verified"] is True
+            offline = verify_receipt(receipt, form)
+            assert offline["digest_verified"] is False
+
+    receipt_only = verify_receipt(receipt, secret=_RECEIPT_SECRET)
+    assert receipt_only["signature_verified"] is True
+    assert receipt_only["payload_provided"] is False
+    assert receipt_only["digest_verified"] is False
+    assert receipt_only["payload_verified"] is False
 
 
 def test_receipt_signature_only_and_malformed_handling() -> None:

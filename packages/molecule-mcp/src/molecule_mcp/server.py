@@ -13,6 +13,9 @@ from . import SERVER_NAME, SERVER_VERSION
 from .purple import hydrate_purple_book
 from .snapshot import ApiDirBackend, Backend, SnapshotError, equivalence_key
 
+MAX_STDIO_LINE_BYTES = 1_048_576
+MAX_BATCH_ITEMS = 32
+
 PROTOCOL_VERSIONS = ("2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05")
 FOUND, NOT_FOUND, UNRESOLVED = "found", "not_found", "unresolved"
 UPGRADE_URL = "https://moleculelineage.com/data/"
@@ -306,7 +309,7 @@ class Tools:
             citations=_cites([r]),
         )
 
-    def get_changes(self, id: str, since: str, until: str | None = None) -> dict[str, Any]:  # noqa: A002
+    def get_changes(self, id: str, since: str, until: str | None = None) -> dict[str, Any]:
         lo = _parse_date(since)
         hi = _parse_date(until) if until else None
         if lo is None or (until and hi is None):
@@ -579,7 +582,7 @@ class Server:
             return None if is_note else _error(mid, e.code, e.message)
         except SnapshotError as e:
             return None if is_note else _error(mid, -32603, str(e))
-        except Exception:  # a tool failure is reported, without exposing local data
+        except Exception:  # noqa: BLE001 - a tool failure is reported, without exposing local data
             return None if is_note else _error(mid, -32603, "internal error during tool call")
         if is_note:
             return None
@@ -610,24 +613,42 @@ class Server:
         raise RpcError(-32601, f"method not found: {method}")
 
     def serve(self, stdin: IO[str], stdout: IO[str]) -> None:
-        for line in stdin:
+        def send(value: object) -> None:
+            stdout.write(json.dumps(value) + "\n")
+            stdout.flush()
+
+        while line := stdin.readline(MAX_STDIO_LINE_BYTES + 1):
+            try:
+                size = len(line.encode("utf-8"))
+            except UnicodeError:  # undecodable input (surrogateescape bytes) is not JSON text
+                while line and not line.endswith("\n"):
+                    line = stdin.readline(MAX_STDIO_LINE_BYTES + 1)
+                send(_error(None, -32700, "parse error"))
+                continue
+            if len(line) > MAX_STDIO_LINE_BYTES or size > MAX_STDIO_LINE_BYTES + 1:
+                # drain the rest of the oversized line without buffering it
+                while line and not line.endswith("\n"):
+                    line = stdin.readline(MAX_STDIO_LINE_BYTES + 1)
+                send(_error(None, -32600, "request too large"))
+                continue
             if not line.strip():
                 continue
             try:
                 msg = json.loads(line, parse_constant=_reject_constant)
-            except ValueError:
+            except (ValueError, RecursionError):
                 resp: dict[str, Any] | None = _error(None, -32700, "parse error")
             else:
-                if isinstance(msg, list) and msg:
+                if isinstance(msg, list):
+                    if not msg or len(msg) > MAX_BATCH_ITEMS:
+                        send(_error(None, -32600, "invalid request: batch must hold 1-32 items"))
+                        continue
                     batch = [r for m in msg if (r := self.handle(m)) is not None]
                     if batch:
-                        stdout.write(json.dumps(batch) + "\n")
-                        stdout.flush()
+                        send(batch)
                     continue
                 resp = self.handle(msg)
             if resp is not None:
-                stdout.write(json.dumps(resp) + "\n")
-                stdout.flush()
+                send(resp)
 
 
 def _error(mid: Any, code: int, message: str) -> dict[str, Any]:

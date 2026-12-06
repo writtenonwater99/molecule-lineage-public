@@ -23,6 +23,10 @@ from . import SERVER_NAME, SERVER_VERSION
 from .integrity import CHECKSUMS, IntegrityError, inventory, safe_path, sha256, verify_snapshot
 from .snapshot import read_object
 
+MAX_SINGLE_FILE_BYTES = 512 * 1024 * 1024
+MAX_TOTAL_SYNC_BYTES = 8 * 1024 * 1024 * 1024
+_CHUNK = 1 << 20
+
 
 class TransferError(ValueError):
     """A download or cache installation could not complete."""
@@ -53,21 +57,47 @@ class _SnapshotRedirect(HTTPRedirectHandler):
 
 
 class Downloader:
-    def __init__(self, endpoint: str, license_key: str | None = None) -> None:
+    def __init__(
+        self,
+        endpoint: str,
+        license_key: str | None = None,
+        *,
+        max_file_bytes: int = MAX_SINGLE_FILE_BYTES,
+        max_total_bytes: int = MAX_TOTAL_SYNC_BYTES,
+    ) -> None:
         self.origin = origin(endpoint)
         self.license_key = license_key
         self.opener = build_opener(_SnapshotRedirect())
+        self.max_file_bytes = max_file_bytes
+        self.max_total_bytes = max_total_bytes
+        self.total_bytes = 0
+
+    def _copy(self, source: IO[bytes], output: IO[bytes], label: str) -> None:
+        """Stream source into output, refusing once a per-file or per-sync byte cap is passed."""
+        size = 0
+        while chunk := source.read(_CHUNK):
+            size += len(chunk)
+            self.total_bytes += len(chunk)
+            if size > self.max_file_bytes:
+                raise TransferError(
+                    f"{label} is larger than {self.max_file_bytes} bytes; refusing the download."
+                )
+            if self.total_bytes > self.max_total_bytes:
+                raise TransferError(
+                    f"The download passed {self.max_total_bytes} bytes in total; refusing it."
+                )
+            output.write(chunk)
 
     def get(self, url: str, path: Path, label: str) -> None:
         same_origin = origin(url) == self.origin
-        request = Request(url, headers={"User-Agent": f"{SERVER_NAME}/{SERVER_VERSION}"})  # noqa: S310
+        request = Request(url, headers={"User-Agent": f"{SERVER_NAME}/{SERVER_VERSION}"})
         if same_origin and self.license_key:
             # unredirected headers cannot be copied to another host by urllib
             request.add_unredirected_header("Authorization", f"Bearer {self.license_key}")
         path.parent.mkdir(parents=True, exist_ok=True)
         try:
             with self.opener.open(request, timeout=60) as source, path.open("wb") as output:
-                shutil.copyfileobj(source, output, length=1 << 20)
+                self._copy(source, output, label)
         except HTTPError as exc:
             exc.close()
             if exc.code == 410:
@@ -156,6 +186,8 @@ def extract_archive(archive: Path, root: Path) -> Path:
             if entry.isdir():
                 path.mkdir(parents=True, exist_ok=True)
             elif entry.isfile() and not entry.issparse():
+                if entry.size > MAX_SINGLE_FILE_BYTES:
+                    raise IntegrityError(f"archive file {name!r} is too large")
                 path.parent.mkdir(parents=True, exist_ok=True)
                 source = tar.extractfile(entry)
                 if source is None:
@@ -218,6 +250,19 @@ def _artifact_urls(raw: object, endpoint: str, base: str) -> dict[str, str]:
     return urls
 
 
+def _same_origin(url: str, manifest_origin: tuple[str, str, int], label: str) -> str:
+    """Every gated download must come from the manifest's own origin (scheme, host, port)."""
+    try:
+        target = origin(url)
+    except TransferError as exc:
+        raise TransferError(f"Gated artifact {label!r} has an unusable URL.") from exc
+    if target != manifest_origin:
+        raise TransferError(
+            f"Gated artifact {label!r} points outside the manifest origin; refusing it."
+        )
+    return url
+
+
 def sync_commercial(dest: Path, endpoint: str, license_key: str) -> str:
     if not re.fullmatch(r"mlin_lic_v1[A-Za-z0-9._~-]+", license_key):
         raise TransferError(
@@ -238,7 +283,11 @@ def sync_commercial(dest: Path, endpoint: str, license_key: str) -> str:
         checksums = gated.get("sha256sums_url", CHECKSUMS)
         if not isinstance(checksums, str) or not checksums:
             raise TransferError("The gated manifest has an invalid SHA256SUMS URL.")
-        checksum_url = urls.pop(CHECKSUMS, urljoin(base, checksums))
+        checksum_url = _same_origin(
+            urls.pop(CHECKSUMS, urljoin(base, checksums)), client.origin, CHECKSUMS
+        )
+        for name, url in urls.items():
+            _same_origin(url, client.origin, name)
         client.get(checksum_url, root / CHECKSUMS, CHECKSUMS)
         expected = inventory(root)
         if unknown := urls.keys() - expected.keys():
@@ -248,7 +297,8 @@ def sync_commercial(dest: Path, endpoint: str, license_key: str) -> str:
             if name == "manifest.json" and sha256(gated_file) == digest:
                 shutil.copyfile(gated_file, path)
             else:
-                client.get(urls.get(name, urljoin(base, quote(name))), path, name)
+                url = _same_origin(urls.get(name, urljoin(base, quote(name))), client.origin, name)
+                client.get(url, path, name)
         verify_snapshot(root)
         release = _check_release(root, gated.get("release_id"))
         install_snapshot(root, dest)

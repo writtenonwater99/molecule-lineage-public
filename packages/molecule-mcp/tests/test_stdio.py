@@ -1,4 +1,3 @@
-# ruff: noqa: S101
 from __future__ import annotations
 
 import json
@@ -31,7 +30,7 @@ def run_stdio(starter: Path, lines: list[object], *opts: str) -> list[Any]:
         "raise SystemExit(main())\n"
     )
     env = {**os.environ, "PYTHONPATH": SOURCE, "MOLECULE_MCP_API_DIR": str(starter)}
-    result = subprocess.run(  # noqa: S603
+    result = subprocess.run(
         [sys.executable, "-c", code, "serve", *opts],
         env=env,
         input="".join(json.dumps(line) + "\n" for line in lines),
@@ -215,3 +214,97 @@ def test_snapshot_dir_flag_and_missing_doctor_message(
     assert "No local snapshot found" in out
     assert "https://moleculelineage.com/api/mcp" in out
     assert "sync-commercial" in out
+
+
+def _serve_text(starter: Path, text: str) -> list[Any]:
+    from io import StringIO
+
+    from molecule_mcp.server import Server
+
+    snapshot = ApiDirBackend(starter)
+    out = StringIO()
+    try:
+        Server(Tools(snapshot, None)).serve(StringIO(text), out)
+    finally:
+        snapshot.close()
+    return [json.loads(line) for line in out.getvalue().splitlines()]
+
+
+def test_stdio_bounds_lines_batches_and_nesting(starter: Path) -> None:
+    from molecule_mcp.server import MAX_BATCH_ITEMS, MAX_STDIO_LINE_BYTES
+
+    assert MAX_STDIO_LINE_BYTES == 1_048_576
+    assert MAX_BATCH_ITEMS == 32
+    ping = rpc("ping", 9)
+    ok = _serve_text(starter, json.dumps([rpc("ping", i) for i in range(32)]) + "\n")
+    assert len(ok) == 1
+    assert len(ok[0]) == 32
+    for batch in ([], [rpc("ping", i) for i in range(33)]):
+        (got,) = _serve_text(starter, json.dumps(batch) + "\n")
+        assert got["id"] is None
+        assert got["error"]["code"] == -32600
+
+    huge = '{"jsonrpc":"2.0","id":1,"method":"ping","pad":"' + "x" * MAX_STDIO_LINE_BYTES + '"}\n'
+    got = _serve_text(starter, huge + json.dumps(ping) + "\n")
+    assert got[0]["error"]["code"] == -32600
+    assert got[1] == {"jsonrpc": "2.0", "id": 9, "result": {}}
+
+    deep = "[" * 200_000 + "]" * 200_000
+    got = _serve_text(starter, deep + "\n" + json.dumps(ping) + "\n")
+    assert got[0]["error"]["code"] == -32700
+    assert got[1]["id"] == 9
+
+
+def test_stdio_undecodable_bytes_are_a_parse_error(starter: Path) -> None:
+    """Bytes that are not UTF-8 reach the loop as surrogateescape text: a -32700 parse error, and
+    the loop goes on (in-process, over both servers, and through a real stdin pipe)."""
+    from io import StringIO
+
+    from molecule_mcp import REMOTE_ENDPOINT, remote
+
+    ping = json.dumps(rpc("ping", 9)) + "\n"
+    bad = b"\xff\n".decode("utf-8", "surrogateescape")
+    for text in (bad + ping, b"\xff".decode("utf-8", "surrogateescape")):
+        got = _serve_text(starter, text)
+        assert got[0] == {
+            "jsonrpc": "2.0",
+            "id": None,
+            "error": {"code": -32700, "message": "parse error"},
+        }
+        assert got[1:] in ([], [{"jsonrpc": "2.0", "id": 9, "result": {}}])
+    out = StringIO()
+    remote.serve_remote(StringIO(bad), out, REMOTE_ENDPOINT)
+    (got,) = [json.loads(line) for line in out.getvalue().splitlines()]
+    assert got["id"] is None and got["error"]["code"] == -32700
+    code = (
+        "import sys\n"
+        "sys.stdin.reconfigure(errors='surrogateescape')\n"
+        "from molecule_mcp.cli import main\n"
+        "raise SystemExit(main())\n"
+    )
+    env = {**os.environ, "PYTHONPATH": SOURCE, "MOLECULE_MCP_API_DIR": str(starter)}
+    result = subprocess.run(
+        [sys.executable, "-c", code, "serve"],
+        env=env,
+        input=b"\xff\n" + ping.encode(),
+        capture_output=True,
+        check=True,
+        timeout=10,
+    )
+    lines = [json.loads(line) for line in result.stdout.splitlines()]
+    assert [m["id"] for m in lines] == [None, 9]
+    assert lines[0]["error"]["code"] == -32700
+
+
+def test_snapshot_sqlite_connections_distrust_the_schema(tmp_path: Path) -> None:
+    import sqlite3
+
+    from molecule_mcp.snapshot import open_locator
+
+    db = tmp_path / "locator.sqlite"
+    sqlite3.connect(db).close()
+    connection = open_locator(db)
+    try:
+        assert connection.execute("PRAGMA trusted_schema").fetchone()[0] == 0
+    finally:
+        connection.close()

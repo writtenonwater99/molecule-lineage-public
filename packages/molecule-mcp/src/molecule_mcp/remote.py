@@ -10,7 +10,10 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-_MAX_LINE = 300 * 1024
+MAX_STDIO_LINE_BYTES = 1_048_576
+# The hosted endpoint takes at most ~300 KiB per request (verify_receipt payloads), so the relay
+# refuses longer lines locally; it stays inside MAX_STDIO_LINE_BYTES.
+_MAX_LINE = min(300 * 1024, MAX_STDIO_LINE_BYTES)
 _MAX_RESPONSE = 4 * 1024 * 1024
 
 
@@ -34,7 +37,10 @@ def _read_response(response: Any, id_: str | int) -> dict[str, Any]:
     raw = response.read(_MAX_RESPONSE + 1)
     if len(raw) > _MAX_RESPONSE:
         raise ValueError("remote response exceeded size limit")
-    value = json.loads(raw, parse_constant=_reject_constant)
+    try:
+        value = json.loads(raw, parse_constant=_reject_constant)
+    except RecursionError as exc:
+        raise ValueError("remote response nested too deeply") from exc
     if (
         not isinstance(value, dict)
         or value.get("jsonrpc") != "2.0"
@@ -69,16 +75,25 @@ def serve_remote(
         stdout.flush()
 
     while line := stdin.readline(_MAX_LINE + 1):
-        if len(line) > _MAX_LINE:
+        try:
+            size = len(line.encode("utf-8"))
+        except UnicodeError:  # undecodable input (surrogateescape bytes) is not JSON text
+            while line and not line.endswith("\n"):
+                line = stdin.readline(_MAX_LINE + 1)
+            send(_rpc_error(None, -32700, "Parse error"))
+            continue
+        if len(line) > _MAX_LINE or size > MAX_STDIO_LINE_BYTES:
             while line and not line.endswith("\n"):
                 line = stdin.readline(_MAX_LINE + 1)
             send(_rpc_error(None, -32600, "Request too large"))
             continue
         try:
             value = json.loads(line, parse_constant=_reject_constant)
-        except ValueError:
+        except (ValueError, RecursionError):
             send(_rpc_error(None, -32700, "Parse error"))
             continue
+        # The hosted endpoint takes one message per POST, so batches are refused here
+        # (and, like the local server, an empty or >32-item batch is always Invalid Request).
         if not isinstance(value, dict) or value.get("jsonrpc") != "2.0":
             send(_rpc_error(None, -32600, "Invalid Request"))
             continue
@@ -100,7 +115,7 @@ def serve_remote(
         if version is not None and value.get("method") != "initialize":
             headers["MCP-Protocol-Version"] = version
         try:
-            request = Request(  # noqa: S310 -- HTTPS checked above; redirects disabled
+            request = Request(
                 endpoint,
                 data=json.dumps(value, allow_nan=False).encode(),
                 headers=headers,

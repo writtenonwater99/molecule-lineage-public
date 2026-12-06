@@ -184,7 +184,7 @@ class ApiDirBackend:
             return [
                 dict(row)
                 for row in self._sqlite.execute(
-                    "select * from fact_locator where fact_table = ? and fact_id = ? "  # noqa: S608
+                    "select * from fact_locator where fact_table = ? and fact_id = ? "
                     "order by " + LOCATOR_ORDER,
                     (fact_table, fact_id),
                 )
@@ -198,7 +198,7 @@ class ApiDirBackend:
             self._duckdb = cast(SqlConnection, duckdb.connect(":memory:"))
         con = self._duckdb
         cursor = con.execute(
-            "select * from read_parquet(?) where fact_table = ? and fact_id = ? "  # noqa: S608
+            "select * from read_parquet(?) where fact_table = ? and fact_id = ? "
             "order by " + LOCATOR_ORDER,
             [str(parquet), fact_table, fact_id],
         )
@@ -209,6 +209,13 @@ def open_locator(path: Path) -> sqlite3.Connection:
     import sqlite3
 
     connection = sqlite3.connect(f"{path.resolve().as_uri()}?mode=ro&immutable=1", uri=True)
+    try:
+        # A snapshot file is data, not code: never run schema-defined SQL functions or views
+        # with side effects from an untrusted database file.
+        connection.execute("PRAGMA trusted_schema=OFF")
+    except BaseException:
+        connection.close()
+        raise
     connection.row_factory = sqlite3.Row
     return connection
 
