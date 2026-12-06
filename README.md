@@ -45,7 +45,7 @@ This repository is the public companion to the hosted service: the open-source M
 | **Server card** | [`/api/mcp/server-card`](https://moleculelineage.com/api/mcp/server-card) |
 | **Authentication** | None for `find_drug`, `resolve_ndc`, `verify_receipt`; optional `Authorization: Bearer mlin_lic_v1...` for commercial tools |
 | **Protocol versions** | `2025-11-25`, `2025-06-18`, `2025-03-26` |
-| **Server info** | `com.moleculelineage/molecule` (`Molecule Lineage`, `v0.1.0`) |
+| **Server info** | `com.moleculelineage/molecule` (`Molecule Lineage`, `v0.1.1`) |
 | **Registry manifest** | [`server.json`](server.json) · [`smithery.yaml`](smithery.yaml) |
 | **Rate limit (keyless)** | `30` requests/minute per IP |
 | **Receipts** | Deterministic `mlin_rcpt_v1.<digest>.<signature>` on every response |
@@ -88,18 +88,14 @@ TOML (`config.toml`):
 url = "https://moleculelineage.com/api/mcp"
 ```
 
-Stdio-only clients can launch the bridge in [`packages/molecule-mcp`](packages/molecule-mcp) instead (Python `>=3.12`, installed straight from this repository with [uv](https://docs.astral.sh/uv/)):
+Stdio-only clients can launch [`molecule-mcp`](https://pypi.org/project/molecule-mcp/) (`packages/molecule-mcp`, Python `>=3.12`) with [uv](https://docs.astral.sh/uv/):
 
 ```json
 {
   "mcpServers": {
     "molecule": {
       "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/writtenonwater99/molecule-lineage-public#subdirectory=packages/molecule-mcp",
-        "molecule-mcp"
-      ]
+      "args": ["molecule-mcp"]
     }
   }
 }
