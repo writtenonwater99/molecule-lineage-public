@@ -6,6 +6,10 @@
 
 # Molecule Lineage
 
+[![mcptry](https://mcptry.com/badge/com.moleculelineage/molecule)](https://mcptry.com/servers/com.moleculelineage/molecule)
+[![PyPI](https://img.shields.io/pypi/v/molecule-mcp.svg)](https://pypi.org/project/molecule-mcp/)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 Molecule Lineage (https://moleculelineage.com) publishes deterministic US drug records built from FDA, CMS, VA, and NLM files. Every figure on the site is cited to the exact federal file and row it came from (`source@edition/file:row`), and every programmatic answer carries a signed, reproducible receipt.
 
 This repository is the public companion to the hosted service: the open-source MCP client package, the public JSON schemas for the site data files, sample files, and registry manifests. The data engine that builds each release is not part of this repository.
@@ -24,8 +28,8 @@ This repository is the public companion to the hosted service: the open-source M
 
 ## Highlights
 
-- **`83,000+` cited drug, package, and labeler pages** — [moleculelineage.com](https://moleculelineage.com) joins the FDA Orange Book, Purple Book, NDC Directory and NSDE, REMS, openFDA drug shortages, weekly CMS NADAC (`850,000+` dated intervals), `12` quarters of CMS Part B ASP payment limits and NDC–HCPCS crosswalks (`1,150+` J-code rates, e.g. [`/drug/pembrolizumab/`](https://moleculelineage.com/drug/pembrolizumab/) → `J9271`), Medicaid State Drug Utilization Data, `$281.95B` of Medicare Part D spending, and CMS Medicare drug price negotiation selections. Every number is cited to `source@edition/file:row`.
-- **Zero-PHI in-browser PBM claims benchmark** — [`/audit/`](https://moleculelineage.com/audit/) reads native `.xlsx`, `.csv`, `.tsv`, and pipe-delimited claims extracts entirely in browser memory; nothing is uploaded and the page carries no telemetry. It benchmarks `46,500+` NDCs, applies `DAW 1/7/8/9` and active FDA shortage controls, adds a same-NDC Mail/Specialty vs. Retail unit-rate comparison, runs a `25%` / `40%` / `55%` brand rebate stress test, and produces a paginated committee PDF (the [sample](samples) runs to 5 pages).
+- **`83,000+` cited drug, package, and labeler pages** — [moleculelineage.com](https://moleculelineage.com) joins the FDA Orange Book, Purple Book, NDC Directory and NSDE, REMS, openFDA drug shortages, weekly CMS NADAC (`820,000+` dated intervals), `12` quarters of CMS Part B ASP payment limits and NDC–HCPCS crosswalks (`1,150+` J-code rates, e.g. [`/drug/pembrolizumab/`](https://moleculelineage.com/drug/pembrolizumab/) → `J9271`), Medicaid State Drug Utilization Data, `$281.95B` of Medicare Part D spending, and CMS Medicare drug price negotiation selections. Every number is cited to `source@edition/file:row`.
+- **Zero-PHI in-browser PBM claims benchmark** — [`/audit/`](https://moleculelineage.com/audit/) reads native `.xlsx`, `.csv`, `.tsv`, and pipe-delimited claims extracts entirely in browser memory; nothing is uploaded and the page carries no telemetry. It benchmarks `39,000+` NDCs, applies `DAW 1/7/8/9` and active FDA shortage controls, adds a same-NDC Mail/Specialty vs. Retail unit-rate comparison, runs a `25%` / `40%` / `55%` brand rebate stress test, and produces a paginated committee PDF (the [sample](samples) runs to 5 pages).
 - **Interactive screener and weekly change feed** — [`/screener/`](https://moleculelineage.com/screener/) filters the full catalog with shareable presets such as [`?preset=partb-jcode`](https://moleculelineage.com/screener/?preset=partb-jcode) and [`?preset=shortage-matched`](https://moleculelineage.com/screener/?preset=shortage-matched). [`/changes/`](https://moleculelineage.com/changes/) lists each release's differences (NADAC, Part B, Patent, Paragraph IV, Shortage filters) with `#watch=` shareable watchlists and an [RSS 2.0 feed](https://moleculelineage.com/changes/rss.xml).
 - **Stateless Streamable HTTP MCP server** — `https://moleculelineage.com/api/mcp` exposes `6` read-only tools, each answer signed with a deterministic `mlin_rcpt_v1` receipt. An optional zero-dependency Python stdio bridge lives in [`packages/molecule-mcp`](packages/molecule-mcp).
 

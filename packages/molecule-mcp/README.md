@@ -2,6 +2,10 @@
 
 <!-- mcp-name: com.moleculelineage/molecule -->
 
+[![mcptry](https://mcptry.com/badge/com.moleculelineage/molecule)](https://mcptry.com/servers/com.moleculelineage/molecule)
+[![PyPI](https://img.shields.io/pypi/v/molecule-mcp.svg)](https://pypi.org/project/molecule-mcp/)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 Query US drug records from published FDA, CMS, VA, and NLM files, cited to exact file and row (`source@edition/file:row`), with deterministic server-signed receipts (`mlin_rcpt_v1...`).
 
 ## Primary connection: Direct Streamable HTTP (zero install)
@@ -94,9 +98,9 @@ In keyless mode (`30` requests/minute per IP), `find_drug` and `resolve_ndc` sea
 | --- | --- | --- | --- |
 | Keyless Lookup & Starter API | `$0` | No (`find_drug`, `resolve_ndc` starter subset + `verify_receipt`) | `83,000+` cited pages, eligible table CSVs, `500`-NDC audit sample, `25`-family screener preview, and keyless starter API (`30` req/min). |
 | [Screener Pro](https://moleculelineage.com/screener/) | `$79/month` | No | Interactive cross-catalog screener, threshold filters, watchlists, and CSV export across `11,300+` exportable small-molecule versions plus view-only biologic browsing. |
-| [Single Audit Pass](https://moleculelineage.com/audit/) | `$299` one-time (`30` days) | No | Single employer plan evaluation across `46,500+` NDCs, `850,000+` dated CMS NADAC intervals, and `1,150+` 12-quarter Part B J-code ASP rates, with cited CSV export and paginated Board PDF. |
+| [Single Audit Pass](https://moleculelineage.com/audit/) | `$299` one-time (`30` days) | No | Single employer plan evaluation across `39,000+` NDCs, `820,000+` dated CMS NADAC intervals, and `1,150+` 12-quarter Part B J-code Payment Limit rates, with cited CSV export and paginated Board PDF. |
 | [Commercial Data Feed](https://moleculelineage.com/data/) | `$299/month` | Yes (all 6 tools) | Full-catalog signed `/api/mcp` lookups plus `38` zstd Parquet views, `2,500+` dated ingredient JSON documents, and `SHA256SUMS` manifests. |
-| [Advisor Unlimited](https://moleculelineage.com/audit/) | `$599/month` | Yes (all 6 tools) | Multi-client advisory practice — unlimited client evaluations and white-label paginated Board PDFs across `46,500+` NDCs, plus all six signed `/api/mcp` tools. |
+| [Advisor Unlimited](https://moleculelineage.com/audit/) | `$599/month` | Yes (all 6 tools) | Multi-client advisory practice — unlimited client evaluations and white-label paginated Board PDFs across `39,000+` NDCs, plus all six signed `/api/mcp` tools. |
 
 FDA Purple Book biologic rows are view-only on web pages and excluded from `/api/mcp` and bulk Parquet/API exports pending FDA reuse confirmation.
 
