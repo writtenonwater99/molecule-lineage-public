@@ -65,7 +65,11 @@ For MCP clients that only launch a local stdio process, install [uv](https://doc
   "mcpServers": {
     "molecule": {
       "command": "uvx",
-      "args": ["molecule-mcp"]
+      "args": [
+        "--from",
+        "git+https://github.com/writtenonwater99/molecule-lineage-public#subdirectory=packages/molecule-mcp",
+        "molecule-mcp"
+      ]
     }
   }
 }
