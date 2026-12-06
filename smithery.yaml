@@ -1,0 +1,34 @@
+# Primary zero-install endpoint: Streamable HTTP at https://moleculelineage.com/api/mcp
+# Stdio-to-HTTPS bridge config below for clients that consume Smithery project manifests.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    additionalProperties: false
+    properties:
+      apiKey:
+        type: string
+        description: Optional Molecule commercial access key (mlin_lic_v1...) for full-catalog tools.
+      licenseKey:
+        type: string
+        description: Alias for apiKey.
+      snapshotDir:
+        type: string
+        description: Optional air-gapped Commercial Data Feed snapshot directory. Omit to bridge to https://moleculelineage.com/api/mcp.
+      apiDir:
+        type: string
+        description: Alias for snapshotDir.
+      purpleCsv:
+        type: string
+        description: Optional path to your locally downloaded FDA Purple Book CSV (offline snapshot mode only).
+  commandFunction: |-
+    (config) => {
+      const args = ['molecule-mcp', 'serve'];
+      const dir = config.snapshotDir || config.apiDir;
+      if (dir) args.push('--snapshot-dir', dir);
+      if (config.purpleCsv) args.push('--purple-csv', config.purpleCsv);
+      const key = config.apiKey || config.licenseKey;
+      const env = key ? { MOLECULE_API_KEY: key } : {};
+      return { command: 'uvx', args, env };
+    }
+  exampleConfig: {}

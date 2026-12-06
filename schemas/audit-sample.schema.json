@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "audit-sample.schema.json",
+  "title": "audit-sample.json: published NDC11 benchmarks and synthetic non-PHI sample claims for /audit/.",
+  "type": "object",
+  "required": ["release_id", "nadac_as_of", "va_as_of", "benchmarks", "sample_claims"],
+  "properties": {
+    "release_id": { "type": "string", "minLength": 1 },
+    "nadac_as_of": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+    "va_as_of": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+    "benchmarks": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "ndc11",
+          "drug_name",
+          "ab_generic_count",
+          "unavailable_shortage_count",
+          "source_locator"
+        ],
+        "properties": {
+          "ndc11": { "type": "string", "pattern": "^\\d{11}$" },
+          "ndc_formatted": { "type": ["string", "null"] },
+          "drug_name": { "type": "string", "minLength": 1 },
+          "ingredient_id": { "type": ["string", "null"] },
+          "ingredient_name": { "type": ["string", "null"] },
+          "ingredient_slug": { "type": ["string", "null"] },
+          "family_kind": { "type": ["string", "null"] },
+          "nadac_per_unit": { "type": ["number", "null"] },
+          "nadac_unit": { "type": ["string", "null"] },
+          "pkg_size": { "type": ["number", "null"] },
+          "va_unit_price": { "type": ["number", "null"] },
+          "ab_generic_count": { "type": "integer", "minimum": 0 },
+          "ab_generic_nadac_per_unit": { "type": ["number", "null"] },
+          "ab_generic_sample_ndc": { "type": ["string", "null"] },
+          "unavailable_shortage_count": { "type": "integer", "minimum": 0 },
+          "sibling_generic_form": { "type": ["string", "null"] },
+          "sibling_generic_30d_nadac": { "type": ["number", "null"] },
+          "sibling_sample_ndc": { "type": ["string", "null"] },
+          "source_locator": { "type": "string" },
+          "hcpcs_code": { "type": ["string", "null"], "pattern": "^[A-Z0-9]{5}$" },
+          "hcpcs_dosage": { "type": ["string", "null"] },
+          "partb_asp_per_bill_unit": { "type": ["number", "null"] },
+          "partb_bill_units_per_pkg": { "type": ["number", "null"] },
+          "partb_pkg_benchmark": { "type": ["number", "null"] },
+          "partb_as_of": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+          "partb_source_locator": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "sample_claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ndc11", "fill_date", "qty", "days_supply", "plan_paid", "member_paid"],
+        "properties": {
+          "ndc11": { "type": "string", "minLength": 1 },
+          "fill_date": { "$ref": "defs.schema.json#/$defs/date" },
+          "qty": { "type": "number", "exclusiveMinimum": 0 },
+          "uom": { "type": ["string", "null"] },
+          "days_supply": { "type": "integer", "minimum": 0 },
+          "daw_code": { "type": ["string", "integer", "null"] },
+          "channel": { "type": ["string", "null"] },
+          "plan_paid": { "type": "number" },
+          "member_paid": { "type": "number" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ingredient.schema.json",
+  "title": "ingredients/<slug>.json",
+  "type": "object",
+  "required": ["ingredient", "key_facts", "versions", "timeline", "price_blocks", "partd_groups", "shortages", "ira", "places_to_check", "coverage", "asof", "block_status", "content_hash"],
+  "properties": {
+    "key_facts": { "type": "array", "maxItems": 4 },
+    "partd_groups": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/partdGroup" } },
+    "versions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["family_slug", "kind", "strengths", "applications", "earliest_final_approval", "marketing_status", "latest_listed_patent_expiry", "product_count", "labeler_count", "prov"],
+        "properties": {
+          "kind": { "enum": ["brand", "generic", "combination"] },
+          "earliest_final_approval": { "anyOf": [ { "$ref": "defs.schema.json#/$defs/date" }, { "$ref": "defs.schema.json#/$defs/text" } ] },
+          "latest_listed_patent_expiry": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+          "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "date_precision", "event_class", "kind", "level", "label_key", "prov"],
+        "properties": {
+          "event_class": { "enum": ["fda_action", "holder_report", "listing_observation", "cms_action", "methodology"] },
+          "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+        }
+      }
+    },
+    "price_blocks": { "type": "array", "maxItems": 3 },
+    "shortages": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/shortageRow" } },
+    "block_status": { "$ref": "defs.schema.json#/$defs/blockStatus" },
+    "content_hash": { "type": "string", "pattern": "^[0-9a-f]{16}$" }
+  }
+}

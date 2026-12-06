@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "defs.schema.json",
+  "title": "Shared definitions for release -> site files",
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "typed": {
+      "type": "object",
+      "required": ["state"],
+      "properties": { "state": { "enum": ["not_given", "suppressed", "not_determined", "none_listed", "not_listed_for_anda", "several"] } },
+      "additionalProperties": false
+    },
+    "text": { "oneOf": [ { "type": "string", "minLength": 1 }, { "$ref": "#/$defs/typed" } ] },
+    "dateOrTyped": { "oneOf": [ { "$ref": "#/$defs/date" }, { "$ref": "#/$defs/typed" } ] },
+    "literal": { "type": "string", "pattern": "^-?\\d+(\\.\\d+)?$" },
+    "prov": {
+      "type": "object",
+      "required": ["source", "asof", "asof_precision", "edition_label", "file", "row_key", "row_no", "primary_url", "origin", "grade", "fallback"],
+      "properties": {
+        "source": { "type": "string", "minLength": 1 },
+        "asof": { "$ref": "#/$defs/date" },
+        "asof_precision": { "enum": ["day", "month", "year"] },
+        "edition_label": { "type": "string" },
+        "file": { "type": "string" },
+        "row_key": { "type": "string" },
+        "row_no": { "type": "integer", "minimum": 0 },
+        "primary_url": { "type": "string", "pattern": "^https://" },
+        "origin": { "type": "string" },
+        "grade": { "type": ["string", "null"] },
+        "fallback": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "shortageRow": {
+      "$comment": "one FDA shortage record of the newest edition held. Status and availability are separate fields, never merged; dates and reason as FDA gives them. On a version page `link` says how the record is tied (matched to a product, or on a package the version lists as unresolved, with that package's link_note); on an ingredient page `versions` names each version it is on.",
+      "type": "object",
+      "required": ["record_key", "package_ndc", "presentation", "status", "availability", "record_kind", "initial_posting_date", "update_date", "discontinued_date", "reason", "prov"],
+      "properties": {
+        "record_key": { "type": "string", "pattern": "^[0-9a-f]{16}$" },
+        "package_ndc": { "type": "string", "minLength": 1 },
+        "presentation": { "$ref": "#/$defs/text" },
+        "company": { "$ref": "#/$defs/text" },
+        "status": { "$ref": "#/$defs/text" },
+        "availability": { "$ref": "#/$defs/text" },
+        "record_kind": { "enum": ["shortage", "discontinuation"] },
+        "initial_posting_date": { "$ref": "#/$defs/dateOrTyped" },
+        "update_date": { "$ref": "#/$defs/dateOrTyped" },
+        "discontinued_date": { "$ref": "#/$defs/dateOrTyped" },
+        "reason": { "$ref": "#/$defs/text" },
+        "link": { "enum": ["matched", "unresolved"] },
+        "versions": {
+          "type": "array", "minItems": 1,
+          "items": { "type": "object", "required": ["family_slug", "link", "link_note"], "properties": { "link": { "enum": ["matched", "unresolved"] } } }
+        },
+        "prov": { "$ref": "#/$defs/prov" }
+      }
+    },
+    "partdCell": { "oneOf": [ { "$ref": "#/$defs/literal" }, { "$ref": "#/$defs/typed" } ] },
+    "partdYear": {
+      "type": "object",
+      "required": ["year", "release_year", "spend", "units", "claims", "benes"],
+      "properties": {
+        "year": { "type": "integer" }, "release_year": { "type": "integer" },
+        "spend": { "$ref": "#/$defs/partdCell" }, "units": { "$ref": "#/$defs/partdCell" },
+        "claims": { "$ref": "#/$defs/partdCell" }, "benes": { "$ref": "#/$defs/partdCell" },
+        "avg_unit_spend": { "$ref": "#/$defs/partdCell" }, "outlier_flag": { "type": "boolean" }
+      }
+    },
+    "partdGroup": {
+      "$comment": "one CMS Part D (Brnd_Name, Gnrc_Name) row; figures as CMS prints them, never summed",
+      "type": "object",
+      "required": ["group", "years", "prov"],
+      "properties": {
+        "group": { "type": "object", "required": ["brnd_name", "gnrc_name"] },
+        "kind": { "enum": ["brand", "generic_name"] },
+        "multi_route": { "type": "boolean" },
+        "years": { "type": "array", "items": { "$ref": "#/$defs/partdYear" } },
+        "data_years": { "type": "array", "items": { "type": "integer" } },
+        "versions": { "type": "array", "items": { "type": "object", "required": ["family_slug", "rule"] } },
+        "manufacturers": { "type": "array", "items": { "type": "object", "required": ["mftr_name", "years"], "properties": { "years": { "type": "array", "items": { "$ref": "#/$defs/partdYear" } } } } },
+        "more_groups": { "type": "array", "items": { "$ref": "#/$defs/partdGroup" } },
+        "prov": { "$ref": "#/$defs/prov" }
+      }
+    },
+    "blockStatus": {
+      "type": "object",
+      "required": ["price_blocks", "partd", "shortages", "ira", "mfp", "biologic", "places_to_check", "patents", "exclusivities"],
+      "additionalProperties": { "enum": ["shown", "no_record", "unmatched", "stale", "not_built", "listed_elsewhere"] }
+    },
+    "coverageRow": {
+      "type": "object",
+      "required": ["block", "source", "first", "last", "origin_mix", "gap_count"]
+    }
+  }
+}

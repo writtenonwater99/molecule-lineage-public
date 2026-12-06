@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "package.schema.json",
+  "title": "packages/<labeler segment>.json",
+  "type": "object",
+  "minProperties": 1,
+  "patternProperties": {
+    "^[0-9]+-[0-9]+-[0-9]+$": { "$ref": "#/$defs/package" }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "package": {
+      "type": "object",
+      "required": ["package_id", "labeler_seg", "labeler", "ndc11", "ndc11_billing", "ndc12", "segments", "periods", "link_note", "families", "nadac", "mfp", "shortages", "shortage_asof", "dailymed"],
+      "allOf": [{ "$ref": "#/$defs/listing" }],
+      "properties": {
+        "package_id": { "type": "string", "pattern": "^[0-9]+-[0-9]+-[0-9]+$" },
+        "labeler_seg": { "type": "string", "pattern": "^[0-9]+$" },
+        "labeler": { "$ref": "defs.schema.json#/$defs/text" },
+        "ndc11": { "$ref": "#/$defs/ndc11" },
+        "ndc11_billing": { "$ref": "#/$defs/billing" },
+        "ndc12": { "$ref": "#/$defs/ndc12" },
+        "segments": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/listing" } },
+        "periods": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/period" } },
+        "link_note": { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/linkNote" }] },
+        "families": {
+          "description": "The versions that list the package or hold one of its evidenced products.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["ingredient_slug", "ingredient_name", "family_slug", "name_literal", "kind", "dose_form", "route"],
+            "properties": {
+              "ingredient_slug": { "type": "string", "minLength": 1 },
+              "ingredient_name": { "type": "string", "minLength": 1 },
+              "family_slug": { "type": "string", "minLength": 1 },
+              "name_literal": { "$ref": "defs.schema.json#/$defs/text" },
+              "kind": { "enum": ["generic", "brand"] },
+              "dose_form": { "$ref": "defs.schema.json#/$defs/text" },
+              "route": { "$ref": "defs.schema.json#/$defs/text" }
+            }
+          }
+        },
+        "nadac": {
+          "type": "object",
+          "required": ["publication_week", "runs", "prov"],
+          "properties": {
+            "publication_week": { "$ref": "#/$defs/optionalDate" },
+            "runs": { "type": "array", "items": { "$ref": "#/$defs/run" } },
+            "prov": { "anyOf": [{ "type": "null" }, { "$ref": "defs.schema.json#/$defs/prov" }] }
+          }
+        },
+        "mfp": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["group", "prices", "packages_listed", "prov"],
+            "properties": {
+              "group": { "type": "object", "required": ["ira_id", "ipay", "cms_name"] },
+              "packages_listed": { "type": "integer", "minimum": 1 },
+              "prov": { "$ref": "defs.schema.json#/$defs/prov" },
+              "prices": { "type": "array", "items": { "$ref": "#/$defs/mfpPrice" } }
+            }
+          }
+        },
+        "shortages": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/shortageRow" } },
+        "shortage_asof": { "$ref": "#/$defs/optionalDate" },
+        "dailymed": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["spl_set_id", "href", "prov"],
+            "properties": {
+              "spl_set_id": { "type": "string", "minLength": 1 },
+              "href": { "type": "string", "pattern": "^https://dailymed[.]nlm[.]nih[.]gov/dailymed/drugInfo[.]cfm[?]setid=" },
+              "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+            }
+          }
+        },
+        "contents": { "type": "array", "items": { "$ref": "#/$defs/kitContent" } }
+      }
+    },
+    "kitContent": {
+      "type": "object",
+      "required": ["component_product_id", "strength_text", "dose_form", "quantity", "unit", "valid_from", "valid_to", "evidence_date", "source_effective_date", "source_url", "source_locator"],
+      "properties": {
+        "component_product_id": { "type": "string", "pattern": "^[NAB][0-9]{6}-[0-9]{3}$" },
+        "strength_text": { "type": "string", "minLength": 1 },
+        "dose_form": { "type": "string", "minLength": 1 },
+        "quantity": { "type": "integer", "minimum": 1 },
+        "unit": { "type": "string", "minLength": 1 },
+        "valid_from": { "$ref": "defs.schema.json#/$defs/date" },
+        "valid_to": { "$ref": "#/$defs/optionalDate" },
+        "evidence_date": { "$ref": "defs.schema.json#/$defs/date" },
+        "source_effective_date": { "$ref": "defs.schema.json#/$defs/date" },
+        "source_url": { "type": "string", "pattern": "^https://" },
+        "source_locator": { "type": "string", "minLength": 1 }
+      }
+    },
+    "optionalDate": { "anyOf": [{ "type": "null" }, { "$ref": "defs.schema.json#/$defs/date" }] },
+    "ndc11": { "oneOf": [{ "type": "string", "pattern": "^[0-9]{5}-[0-9]{4}-[0-9]{2}$" }, { "$ref": "defs.schema.json#/$defs/typed" }] },
+    "billing": { "oneOf": [{ "type": "string", "pattern": "^[0-9]{11}$" }, { "$ref": "defs.schema.json#/$defs/typed" }] },
+    "ndc12": { "oneOf": [{ "type": "string", "pattern": "^[0-9]{12}$" }, { "$ref": "defs.schema.json#/$defs/typed" }] },
+    "linkNote": {
+      "type": "object",
+      "required": ["reason", "candidates"],
+      "properties": {
+        "reason": { "type": "string", "minLength": 1 },
+        "candidates": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "period": {
+      "type": "object",
+      "required": ["from", "to", "grade", "product_id", "versions", "segment", "prov"],
+      "properties": {
+        "from": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "to": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "grade": { "type": ["string", "null"] },
+        "product_id": { "type": ["string", "null"] },
+        "versions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^/drug/[^/]+/[^/]+/#products$" }
+        },
+        "segment": { "type": "integer", "minimum": 0 },
+        "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+      }
+    },
+    "listing": {
+      "type": "object",
+      "required": ["source_file", "opened_asof", "opened_is_baseline", "first_seen", "last_seen", "first_absent", "valid_from", "valid_to", "proprietary_name", "marketing_category", "marketing_start_reported", "marketing_end_reported", "inactivation_reported", "reactivation_reported", "state", "prov"],
+      "properties": {
+        "source_file": { "enum": ["finished", "nsde_only"] },
+        "opened_asof": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "opened_is_baseline": { "type": "boolean" },
+        "first_seen": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "last_seen": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "first_absent": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "valid_from": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "valid_to": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "proprietary_name": { "$ref": "defs.schema.json#/$defs/text" },
+        "marketing_category": { "$ref": "defs.schema.json#/$defs/text" },
+        "marketing_start_reported": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "marketing_end_reported": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "inactivation_reported": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "reactivation_reported": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "state": { "enum": ["active", "inactivated", "reactivated"] },
+        "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+      }
+    },
+    "run": {
+      "type": "object",
+      "required": ["first", "last", "effective", "rate", "unit", "class_rate", "pharmacy_type", "otc", "explanation_codes", "weeks"],
+      "properties": {
+        "first": { "$ref": "defs.schema.json#/$defs/date" },
+        "last": { "$ref": "defs.schema.json#/$defs/date" },
+        "effective": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "rate": { "$ref": "defs.schema.json#/$defs/literal" },
+        "unit": { "$ref": "defs.schema.json#/$defs/text" },
+        "class_rate": { "$ref": "defs.schema.json#/$defs/text" },
+        "pharmacy_type": { "$ref": "defs.schema.json#/$defs/text" },
+        "otc": { "$ref": "defs.schema.json#/$defs/text" },
+        "explanation_codes": { "$ref": "defs.schema.json#/$defs/text" },
+        "weeks": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "mfpPrice": {
+      "type": "object",
+      "required": ["basis", "identifier", "amount_literal", "unit", "mfp_start", "mfp_end", "in_effect", "packages", "rows", "prov"],
+      "properties": {
+        "basis": { "enum": ["thirty_day", "ndc9_unit", "hcpcs_dose"] },
+        "identifier": { "type": "string" },
+        "amount_literal": { "type": "string", "minLength": 1 },
+        "mfp_start": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "mfp_end": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "in_effect": { "type": "boolean" },
+        "packages": { "type": "array", "items": { "type": "string" } },
+        "rows": { "type": "integer", "minimum": 1 },
+        "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+      }
+    }
+  }
+}

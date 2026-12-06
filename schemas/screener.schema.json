@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "screener.schema.json",
+  "title": "screener.json: cross-catalog listed endpoint, Paragraph IV, shortage, and spend summary rows plus recent release diffs.",
+  "type": "object",
+  "required": ["release_id", "as_of", "total_rows", "preview_limit", "rows", "recent_diffs"],
+  "properties": {
+    "release_id": { "type": "string", "minLength": 1 },
+    "as_of": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+    "total_rows": { "type": "integer", "minimum": 0 },
+    "preview_limit": { "type": "integer", "minimum": 0 },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "family_id",
+          "ingredient_id",
+          "ingredient_slug",
+          "family_slug",
+          "display_name",
+          "ingredient_name",
+          "active_patent_count",
+          "ab_generic_count",
+          "biosimilar_count",
+          "interchangeable_count",
+          "piv_anda_count",
+          "active_shortage_count",
+          "has_purple_book",
+          "source_locator"
+        ],
+        "properties": {
+          "family_id": { "type": "string", "minLength": 1 },
+          "ingredient_id": { "type": "string", "minLength": 1 },
+          "ingredient_slug": { "type": "string", "minLength": 1 },
+          "family_slug": { "type": "string", "minLength": 1 },
+          "display_name": { "type": "string", "minLength": 1 },
+          "ingredient_name": { "type": "string", "minLength": 1 },
+          "form_group": { "type": ["string", "null"] },
+          "pathway": { "type": ["string", "null"] },
+          "primary_appl": { "type": ["string", "null"] },
+          "partd_2024_spend": { "type": ["number", "null"] },
+          "earliest_ds_patent_expiry": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+          "latest_listed_endpoint": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+          "active_patent_count": { "type": "integer", "minimum": 0 },
+          "ab_generic_count": { "type": "integer", "minimum": 0 },
+          "biosimilar_count": { "type": "integer", "minimum": 0 },
+          "interchangeable_count": { "type": "integer", "minimum": 0 },
+          "piv_anda_count": { "type": ["integer", "null"], "minimum": 0 },
+          "active_shortage_count": { "type": "integer", "minimum": 0 },
+          "ira_ipay": { "type": ["integer", "null"] },
+          "brand_nadac_per_unit": { "type": ["number", "null"] },
+          "generic_nadac_per_unit": { "type": ["number", "null"] },
+          "nadac_unit": { "type": ["string", "null"] },
+          "hcpcs_code": { "type": ["string", "null"], "pattern": "^[A-Z0-9]{5}$" },
+          "hcpcs_dosage": { "type": ["string", "null"] },
+          "partb_asp_per_bill_unit": { "type": ["number", "null"] },
+          "has_purple_book": { "type": "boolean" },
+          "source_locator": { "type": "string" }
+        }
+      }
+    },
+    "recent_diffs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["event_type", "date", "ingredient_slug", "display_name", "summary", "source_locator"],
+        "properties": {
+          "event_type": { "type": "string", "minLength": 1 },
+          "date": { "oneOf": [{ "$ref": "defs.schema.json#/$defs/date" }, { "type": "null" }] },
+          "family_id": { "type": ["string", "null"] },
+          "family_slug": { "type": ["string", "null"] },
+          "ingredient_slug": { "type": ["string", "null"] },
+          "display_name": { "type": "string", "minLength": 1 },
+          "ndc11": { "type": ["string", "null"] },
+          "magnitude": { "type": ["number", "null"] },
+          "summary": { "type": "string", "minLength": 1 },
+          "source_locator": { "type": "string" }
+        }
+      }
+    }
+  }
+}

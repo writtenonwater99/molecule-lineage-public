@@ -1,0 +1,87 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.moleculelineage/molecule",
+  "title": "Molecule Lineage",
+  "description": "US drug records from FDA, CMS, VA and NLM files, cited to file and row, with signed receipts.",
+  "version": "0.1.0",
+  "websiteUrl": "https://moleculelineage.com/agent-onboarding/SKILL.md",
+  "icons": [
+    {
+      "src": "https://moleculelineage.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/writtenonwater99/molecule-lineage-public",
+    "source": "github",
+    "subfolder": "packages/molecule-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moleculelineage.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Bearer mlin_lic_v1... commercial access key. Omit for keyless calls (find_drug, resolve_ndc, verify_receipt).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "molecule-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "serve",
+          "isRequired": false
+        },
+        {
+          "type": "named",
+          "name": "--snapshot-dir",
+          "description": "Optional path to an air-gapped Commercial Data Feed Parquet/JSON snapshot installed with molecule-mcp sync-commercial.",
+          "format": "filepath",
+          "isRequired": false
+        },
+        {
+          "type": "named",
+          "name": "--purple-csv",
+          "description": "Optional path to your own local FDA Purple Book CSV to enable offline BLA lookups.",
+          "format": "filepath",
+          "isRequired": false
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "MOLECULE_API_KEY",
+          "description": "Optional Molecule access key (mlin_lic_v1...) for full-catalog and commercial tools.",
+          "isSecret": true,
+          "isRequired": false
+        },
+        {
+          "name": "MOLECULE_LICENSE_KEY",
+          "description": "Alias for MOLECULE_API_KEY.",
+          "isSecret": true,
+          "isRequired": false
+        },
+        {
+          "name": "MOLECULE_SNAPSHOT_DIR",
+          "description": "Optional air-gapped snapshot directory (alias: MOLECULE_MCP_API_DIR).",
+          "format": "filepath",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

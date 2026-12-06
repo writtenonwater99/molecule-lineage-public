@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "site.schema.json",
+  "title": "site.json: per-source as-of, max age, RxNorm version, operator, credits, blocks built. No release id.",
+  "type": "object",
+  "required": ["built_from_asof", "max_age_days", "rxnorm_version", "operator", "credits", "index_versions", "blocks_built"],
+  "properties": {
+    "built_from_asof": { "type": "object", "additionalProperties": { "$ref": "defs.schema.json#/$defs/date" } },
+    "max_age_days": { "type": "object", "additionalProperties": { "type": ["integer", "null"] } },
+    "rxnorm_version": { "type": "string" },
+    "operator": { "const": "Molecule Lineage" },
+    "credits": { "type": "object", "required": ["nlm", "fda", "cms"], "additionalProperties": { "type": "string" } },
+    "index_versions": { "type": "boolean" },
+    "index_core": { "type": "boolean" },
+    "blocks_built": { "type": "array", "items": { "type": "string" } },
+    "release_id": false
+  }
+}

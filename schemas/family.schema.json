@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "family.schema.json",
+  "title": "families/<ingredient>/<family>.json",
+  "type": "object",
+  "required": ["family", "products", "applications", "application_events", "patents", "exclusivities", "presentations", "unresolved_packages", "nadac", "partd", "mfp", "biologic", "shortages", "places_to_check", "dailymed_links", "coverage", "asof", "block_status", "content_hash"],
+  "properties": {
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["product_id", "strength_text", "components", "approval_date", "marketing_status", "te", "is_rld", "is_rs", "prov"],
+        "properties": {
+          "te": { "type": "array", "items": { "type": "object", "required": ["code", "comparator_group", "prov"], "properties": { "prov": { "$ref": "defs.schema.json#/$defs/prov" } } } },
+          "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+        }
+      }
+    },
+    "product_refs": {
+      "description": "only on a version with no product of its own: the products its packages are assigned to, each with the version that holds it.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "object", "required": ["product_id", "appl_type", "appl_no", "ingredient_slug", "family_slug", "family_kind"] }
+    },
+    "application_events": { "type": "array", "items": { "type": "object", "required": ["date", "event_class", "kind", "prov"], "properties": { "prov": { "$ref": "defs.schema.json#/$defs/prov" } } } },
+    "patents": {
+      "type": "object",
+      "required": ["latest_listed_expiry", "pediatric_endpoint", "rows"],
+      "properties": {
+        "latest_listed_expiry": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "pediatric_endpoint": { "$ref": "defs.schema.json#/$defs/dateOrTyped" },
+        "rows": { "type": "array", "items": { "type": "object", "required": ["patent_no", "is_ped_row", "expiry", "prov"], "properties": { "prov": { "$ref": "defs.schema.json#/$defs/prov" } } } }
+      }
+    },
+    "presentations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "packages"],
+        "properties": {
+          "kind": { "enum": ["brand", "authorized_generic", "generic", "biologic_reference", "biosimilar", "unresolved"] },
+          "packages": { "type": "array", "items": { "type": "object", "required": ["package_id", "state", "periods", "prov"], "properties": { "prov": { "$ref": "defs.schema.json#/$defs/prov" } } } }
+        }
+      }
+    },
+    "unresolved_packages": { "type": "object", "required": ["count"] },
+    "nadac": { "type": "object", "required": ["panels_ref", "runs", "coverage_by_year"] },
+    "shortages": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/shortageRow" } },
+    "partd": { "anyOf": [ { "type": "null" }, { "$ref": "defs.schema.json#/$defs/partdGroup" } ] },
+    "block_status": { "$ref": "defs.schema.json#/$defs/blockStatus" },
+    "content_hash": { "type": "string", "pattern": "^[0-9a-f]{16}$" }
+  }
+}

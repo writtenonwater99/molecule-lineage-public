@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "names.schema.json",
+  "title": "names.json and az/<letter>.json: [{n, k, i, f}]",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["n", "k", "i", "f"],
+    "properties": {
+      "n": { "type": "string", "minLength": 1 },
+      "k": { "enum": ["ingredient", "brand", "synonym", "salt", "hcpcs", "appl"] },
+      "i": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "f": { "type": ["string", "null"] }
+    },
+    "additionalProperties": false
+  }
+}

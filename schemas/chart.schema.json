@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "chart.schema.json",
+  "title": "chart/<ingredient>/<family>.json: one panel per product and pricing unit",
+  "type": "object",
+  "required": ["time_domain", "panels"],
+  "properties": {
+    "time_domain": { "type": "array", "items": { "$ref": "defs.schema.json#/$defs/date" }, "minItems": 2, "maxItems": 2 },
+    "panels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["panel_id", "product_id", "label", "unit", "series_kind", "class_rates", "points", "gaps", "latest", "summary", "y_max_literal", "markers", "prov"],
+        "properties": {
+          "series_kind": { "enum": ["brand", "generic"] },
+          "points": { "type": "array", "items": { "type": "array", "prefixItems": [ { "$ref": "defs.schema.json#/$defs/date" }, { "$ref": "defs.schema.json#/$defs/literal" }, { "$ref": "defs.schema.json#/$defs/literal" }, { "type": "integer", "minimum": 1 } ], "items": false } },
+          "gaps": { "type": "array", "items": { "type": "array", "prefixItems": [ { "$ref": "defs.schema.json#/$defs/date" }, { "$ref": "defs.schema.json#/$defs/date" }, { "enum": ["source_week_missing", "no_rate_published", "not_matched", "series_ended"] } ], "items": false } },
+          "latest": { "type": "object", "required": ["date", "literal", "ended", "cms_last"] },
+          "summary": { "type": "object", "required": ["weeks_with_rate", "weeks_total", "first", "last", "gap_periods", "weeks_not_matched"] },
+          "y_max_literal": { "$ref": "defs.schema.json#/$defs/literal" },
+          "prov": { "$ref": "defs.schema.json#/$defs/prov" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+[project]
+name = "molecule-mcp"
+version = "0.1.0"
+description = "Molecule Lineage MCP stdio-to-HTTPS bridge, receipt verifier, and air-gapped snapshot reader"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+parquet = ["duckdb>=1.4,<2"]
+
+[project.scripts]
+molecule-mcp = "molecule_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://moleculelineage.com/console/"
+Documentation = "https://moleculelineage.com/agent-onboarding/SKILL.md"
+Repository = "https://github.com/writtenonwater99/molecule-lineage-public"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+source-include = ["server.json", "smithery.yaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

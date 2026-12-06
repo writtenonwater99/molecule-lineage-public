@@ -1,0 +1,984 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Title (PBM Claims Benchmark Review - Confidential Plan Sponsor Fiduciary Review) /Author (Independent Benefits Advisor) /Subject (2026 Claims Cohort \267 release 20261206-01 \267 mlin_run_v1:0656e90e1d7c0ea0) /Creator (Molecule Lineage PBM Claims Benchmark Audit) /Producer (Molecule Lineage) >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 17270 >>
+stream
+0.122 0.294 0.6 rg 36 760.5 540 3.5 re f
+BT /F2 7.6 Tf 0.122 0.294 0.6 rg 1 0 0 1 36 746 Tm (MOLECULE LINEAGE \267 BY ZKELETON) Tj ET
+BT /F2 6.2 Tf 0.631 0.384 0.027 rg 1 0 0 1 184.502 746 Tm (ILLUSTRATIVE SYNTHETIC WALKTHROUGH COHORT) Tj ET
+BT /F2 19 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 724 Tm (Executive Fiduciary Summary) Tj ET
+BT /F1 9.4 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 709 Tm (PBM Claims Benchmark Review \267 2026 Claims Cohort) Tj ET
+BT /F2 6.2 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 693 Tm (PREPARED FOR) Tj ET
+BT /F2 11 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 681 Tm (Confidential Plan Sponsor Fiduciary Review) Tj ET
+BT /F2 6.2 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 660.5 Tm (PREPARED BY) Tj ET
+BT /F1 9.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 649.5 Tm (Independent Benefits Advisor) Tj ET
+0.973 0.98 0.988 rg 0.796 0.835 0.882 RG 0.6 w 362 646.2 214 105.8 re B
+BT /F1 6.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 370 740 Tm (Lineage release) Tj ET
+BT /F3 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 524.44 740 Tm (20261206-01) Tj ET
+0.886 0.91 0.941 RG 0.4 w 370 735.4 m 568 735.4 l S
+BT /F1 6.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 370 725.6 Tm (CMS NADAC as of) Tj ET
+BT /F3 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 520.48 725.6 Tm (Nov 25, 2026) Tj ET
+0.886 0.91 0.941 RG 0.4 w 370 721 m 568 721 l S
+BT /F1 6.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 370 711.2 Tm (VA FSS edition) Tj ET
+BT /F3 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 524.44 711.2 Tm (Dec 1, 2026) Tj ET
+0.886 0.91 0.941 RG 0.4 w 370 706.6 m 568 706.6 l S
+BT /F1 6.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 370 696.8 Tm (Benchmark pack) Tj ET
+BT /F3 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 536.32 696.8 Tm (500 NDCs) Tj ET
+0.886 0.91 0.941 RG 0.4 w 370 692.2 m 568 692.2 l S
+BT /F1 6.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 370 682.4 Tm (Dispensing allowance) Tj ET
+BT /F3 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 516.52 682.4 Tm ($10.00 / fill) Tj ET
+0.886 0.91 0.941 RG 0.4 w 370 677.8 m 568 677.8 l S
+BT /F1 6.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 370 668 Tm (Date-of-service rates) Tj ET
+BT /F3 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 472.96 668 Tm (2024-01-01 to 2026-11-25) Tj ET
+0.886 0.91 0.941 RG 0.4 w 370 663.4 m 568 663.4 l S
+BT /F1 6.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 370 653.6 Tm (Run receipt) Tj ET
+BT /F3 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 457.12 653.6 Tm (mlin_run_v1:0656e90e1d7c0ea0) Tj ET
+0.059 0.09 0.165 RG 1 w 36 641 m 576 641 l S
+1 1 1 rg 0.796 0.835 0.882 RG 0.6 w 36 579 128.25 55 re B
+0.2 0.255 0.333 rg 36 631.6 128.25 2.4 re f
+BT /F2 6.1 Tf 0.392 0.455 0.545 rg 1 0 0 1 44 621 Tm (GROSS PLAN + MEMBER SPEND) Tj ET
+BT /F2 14.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 44 603 Tm ($62,490.55) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 44 592.5 Tm (Plan $61,364.68) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 44 584.7 Tm (Member $1,125.87) Tj ET
+1 1 1 rg 0.796 0.835 0.882 RG 0.6 w 173.25 579 128.25 55 re B
+0.2 0.255 0.333 rg 173.25 631.6 128.25 2.4 re f
+BT /F2 6.1 Tf 0.392 0.455 0.545 rg 1 0 0 1 181.25 621 Tm (FEDERAL BENCHMARK TOTAL) Tj ET
+BT /F2 14.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 181.25 603 Tm ($28,800.09) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 181.25 592.5 Tm (Published federal rates) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 181.25 584.7 Tm (+ $10.00/fill pharmacy allowance) Tj ET
+1 1 1 rg 0.796 0.835 0.882 RG 0.6 w 310.5 579 128.25 55 re B
+0.122 0.294 0.6 rg 310.5 631.6 128.25 2.4 re f
+BT /F2 5.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 318.5 624.4 Tm (GROSS PAID ABOVE BENCHMARK) Tj ET
+BT /F2 5.6 Tf 0.392 0.455 0.545 rg 1 0 0 1 318.5 617.8 Tm (\(MODULES A + B\)) Tj ET
+BT /F2 14.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 318.5 603 Tm ($31,017.67) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 318.5 592.5 Tm (49.6% of gross spend) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 318.5 584.7 Tm (P&T formulary review: $2,715.54) Tj ET
+1 1 1 rg 0.796 0.835 0.882 RG 0.6 w 447.75 579 128.25 55 re B
+0.059 0.463 0.431 rg 447.75 631.6 128.25 2.4 re f
+BT /F2 6.1 Tf 0.392 0.455 0.545 rg 1 0 0 1 455.75 621 Tm (NET CLAIMS & MATCH RATE) Tj ET
+BT /F2 14.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 455.75 603 Tm (27 claims) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 455.75 592.5 Tm (100.0% benchmark matched) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 455.75 584.7 Tm (2 reversed rows netted) Tj ET
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 561 Tm (Module A / B / C Variance Breakdown) Tj ET
+BT /F2 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 417.146 561 Tm (Gross paid above benchmark = Modules A + B) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 556 m 576 556 l S
+0.945 0.961 0.976 rg 36 534.6 540 21.4 re f
+0.796 0.835 0.882 RG 0.6 w 36 534.6 m 576 534.6 l S
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 545.9 Tm (MODULE & BENCHMARK BASIS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 280.619 545.9 Tm (CLAIMS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 335.698 545.9 Tm (GROSS PAID) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 417.196 545.9 Tm (FEDERAL) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 406.021 538.2 Tm (BENCHMARK) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 493.967 545.9 Tm (GROSS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 484.146 538.2 Tm (VARIANCE) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 532.679 545.9 Tm (% OF GROSS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 550.986 538.2 Tm (SPEND) Tj ET
+BT /F2 7.1 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 525 Tm (Module A \267 Own-NDC benchmark variance) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 517 Tm (Flagged claims by basis: CMS NADAC 9 \267 CMS Part B ASP 2) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 296.327 525.2 Tm (11) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 339.472 525.2 Tm ($24,568.95) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 411.472 525.2 Tm ($18,675.15) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 485.309 525.2 Tm ($5,893.80) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 556.275 525.2 Tm (9.4%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 512.5 m 576 512.5 l S
+BT /F2 7.1 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 502.9 Tm (Module B \267 Brand dispensed with an AB-rated generic listed) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 494.9 Tm (AB generic CMS NADAC + $10.00/fill \267 1 fill excused \(FDA shortage\)) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 300.164 503.1 Tm (5) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 339.472 503.1 Tm ($34,390.40) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 415.309 503.1 Tm ($9,266.53) Tj ET
+BT /F2 6.9 Tf 0.631 0.384 0.027 rg 1 0 0 1 481.472 503.1 Tm ($25,123.87) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 552.438 503.1 Tm (40.2%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 490.4 m 576 490.4 l S
+BT /F2 7.1 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 480.8 Tm (Module C \267 P&T Formulary Review Candidates) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 472.8 Tm (Distinct dosage forms \267 separate clinical P&T opportunity \(excluded from the Modu...) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 300.164 481 Tm (3) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 343.309 481 Tm ($2,776.00) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 424.9 481 Tm ($60.46) Tj ET
+BT /F2 6.9 Tf 0.31 0.365 0.584 rg 1 0 0 1 485.309 481 Tm ($2,715.54) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 556.275 481 Tm (4.3%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 468.3 m 576 468.3 l S
+BT /F2 7.1 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 458.7 Tm (Control fills \(DAW / shortage\)) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 450.7 Tm (DAW 1/7/8 brand controls, FDA supply constraint, paid within benchmark) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 300.164 458.9 Tm (8) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 349.063 458.9 Tm ($755.20) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 421.063 458.9 Tm ($797.95) Tj ET
+BT /F1 6.9 Tf 0.278 0.333 0.412 rg 1 0 0 1 498.736 458.9 Tm ($0.00) Tj ET
+BT /F1 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 556.275 458.9 Tm (0.0%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 446.2 m 576 446.2 l S
+0.059 0.09 0.165 RG 0.8 w 36 446.2 m 576 446.2 l S
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 436.8 Tm (Total net claims \(all modules\)) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 296.327 436.8 Tm (27) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 339.472 436.8 Tm ($62,490.55) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 411.472 436.8 Tm ($28,800.09) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 481.472 436.8 Tm ($33,733.21) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 552.438 436.8 Tm (54.0%) Tj ET
+0.059 0.09 0.165 RG 0.8 w 36 432.3 m 576 432.3 l S
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 413.3 Tm (Dispensing Channel Breakdown) Tj ET
+BT /F2 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 538.783 413.3 Tm (4 channels) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 408.3 m 576 408.3 l S
+0.945 0.961 0.976 rg 36 386.9 540 21.4 re f
+0.796 0.835 0.882 RG 0.6 w 36 386.9 m 576 386.9 l S
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 398.2 Tm (CHANNEL) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 119.158 398.2 Tm (NET FILLS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 181.698 398.2 Tm (GROSS PAID) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 263.196 398.2 Tm (FEDERAL) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 252.021 390.5 Tm (BENCHMARK) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 317.469 398.2 Tm (MODULE A) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 375.469 398.2 Tm (MODULE B) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 433.469 398.2 Tm (MODULE C) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 475.773 398.2 Tm (CONTROLS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 549.967 398.2 Tm (GROSS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 540.146 390.5 Tm (VARIANCE) Tj ET
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 377.6 Tm (SPECIALTY) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 146.219 377.6 Tm (6) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 185.973 377.6 Tm ($44,795.00) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 257.973 377.6 Tm ($18,212.80) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 319.754 377.6 Tm ($4,146.96) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 373.973 377.6 Tm ($22,435.24) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 448.986 377.6 Tm ($0.00) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 506.219 377.6 Tm (0) Tj ET
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 537.973 377.6 Tm ($26,582.20) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 373.1 m 576 373.1 l S
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 363.8 Tm (MAIL) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 146.219 363.8 Tm (6) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 189.754 363.8 Tm ($9,743.80) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 261.754 363.8 Tm ($6,604.82) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.425 363.8 Tm ($858.46) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 377.754 363.8 Tm ($1,925.53) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 441.425 363.8 Tm ($364.05) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 506.219 363.8 Tm (2) Tj ET
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 541.754 363.8 Tm ($3,148.04) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 359.3 m 576 359.3 l S
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 350 Tm (RETAIL) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 142.438 350 Tm (13) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 189.754 350 Tm ($5,525.55) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 261.754 350 Tm ($2,094.78) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.425 350 Tm ($349.87) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 383.425 350 Tm ($763.10) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 435.754 350 Tm ($2,351.49) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 506.219 350 Tm (6) Tj ET
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 541.754 350 Tm ($3,464.46) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 345.5 m 576 345.5 l S
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 336.2 Tm (MEDICAL) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 146.219 336.2 Tm (2) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 189.754 336.2 Tm ($2,426.20) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 261.754 336.2 Tm ($1,887.69) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.425 336.2 Tm ($538.51) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 390.986 336.2 Tm ($0.00) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 448.986 336.2 Tm ($0.00) Tj ET
+BT /F1 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 506.219 336.2 Tm (0) Tj ET
+BT /F2 6.8 Tf 0.059 0.09 0.165 rg 1 0 0 1 547.425 336.2 Tm ($538.51) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 331.7 m 576 331.7 l S
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 312.7 Tm (Question-Fit & Scope Diagnostics) Tj ET
+BT /F2 7.2 Tf 0.631 0.384 0.027 rg 1 0 0 1 425.16 312.7 Tm (Medical-benefit / Part B ASP scope detected) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 307.7 m 576 307.7 l S
+0.973 0.98 0.988 rg 0.886 0.91 0.941 RG 0.5 w 36 270.7 174.667 32 re B
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 43 293.7 Tm (RETAIL / PHARMACY BENCHMARKED) Tj ET
+BT /F2 8.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 43 283.2 Tm (25 claims \267 $60,064.35) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 43 274.7 Tm (Compared against CMS NADAC & AB generics) Tj ET
+0.973 0.98 0.988 rg 0.886 0.91 0.941 RG 0.5 w 218.667 270.7 174.667 32 re B
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 225.667 293.7 Tm (CMS PART B PAYMENT LIMIT \(ASP + 6%\)) Tj ET
+BT /F2 8.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 225.667 283.2 Tm (2 claims \267 $2,426.20) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 225.667 274.7 Tm (HCPCS J1335, J2426) Tj ET
+0.973 0.98 0.988 rg 0.886 0.91 0.941 RG 0.5 w 401.333 270.7 174.667 32 re B
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 408.333 293.7 Tm (SPECIALTY: MEDICAID SDUD / VA) Tj ET
+BT /F2 8.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 408.333 283.2 Tm (0 claims \267 $0.00) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 408.333 274.7 Tm (0 claims on Medicaid SDUD \(before rebates\)) Tj ET
+0.973 0.98 0.988 rg 0.886 0.91 0.941 RG 0.5 w 36 234.7 174.667 32 re B
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 43 257.7 Tm (DATE-OF-SERVICE RATE MATCHED) Tj ET
+BT /F2 8.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 43 247.2 Tm (22 claims \267 $57,288.35) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 43 238.7 Tm (0 claims on the snapshot rate \(date outside history\)) Tj ET
+0.973 0.98 0.988 rg 0.886 0.91 0.941 RG 0.5 w 218.667 234.7 174.667 32 re B
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 225.667 257.7 Tm (OUTSIDE BENCHMARK SCOPE) Tj ET
+BT /F2 8.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 225.667 247.2 Tm (0 claims \267 $0.00) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 225.667 238.7 Tm (0 not in pack \267 0 unpriced or unconfirmed unit) Tj ET
+0.973 0.98 0.988 rg 0.886 0.91 0.941 RG 0.5 w 401.333 234.7 174.667 32 re B
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 408.333 257.7 Tm (CONTROL FILLS \(DAW / SHORTAGE\)) Tj ET
+BT /F2 8.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 408.333 247.2 Tm (8 claims \267 $755.20) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 408.333 238.7 Tm (DAW 1/7/8 + FDA supply constraints + within benchmark) Tj ET
+0.631 0.384 0.027 rg 36 226.5 2 2 re f
+BT /F1 6.4 Tf 0.2 0.255 0.333 rg 1 0 0 1 43 226.46 Tm (Medical-benefit / Part B ASP scope detected: 2 claims \($2,426.20\) \(J1335, J2426\) carry HCPCS or infusion markers and are scored against CMS Part B ASP.) Tj ET
+0.973 0.98 0.988 rg 0.796 0.835 0.882 RG 0.5 w 36 176.5 540 42.2 re B
+0.122 0.294 0.6 rg 36 176.5 2.4 42.2 re f
+BT /F2 6.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 46 208.5 Tm (BOARD READING) Tj ET
+BT /F1 6.9 Tf 0.118 0.161 0.231 rg 1 0 0 1 46 198.9 Tm (Gross paid above benchmark \(Modules A + B\): $31,017.67 across 16 flagged claims \($5,893.80 Module A + $25,123.87 Module B\).) Tj ET
+BT /F1 6.9 Tf 0.118 0.161 0.231 rg 1 0 0 1 46 189.5 Tm (P&T formulary review candidates \(Module C\): $2,715.54 across 3 claims on distinct dosage forms \(reported separately\).) Tj ET
+BT /F1 6.9 Tf 0.118 0.161 0.231 rg 1 0 0 1 46 180.1 Tm (After a 55% assumed brand rebate on eligible brands and Modules B & C, $11,451.72 \(18.3% of gross spend\) remains.) Tj ET
+BT /F2 6.2 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 158.5 Tm (GROSS SPEND COMPOSITION) Tj ET
+0.122 0.294 0.6 rg 36 142.5 50.93 11 re f
+0.631 0.384 0.027 rg 86.93 142.5 217.103 11 re f
+0.31 0.365 0.584 rg 304.033 142.5 23.466 11 re f
+0.796 0.835 0.882 rg 327.499 142.5 248.501 11 re f
+0.122 0.294 0.6 rg 36 130.5 6 6 re f
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 45 130.9 Tm (Module A variance $5,893.80 \(9.4%\)) Tj ET
+0.631 0.384 0.027 rg 306 130.5 6 6 re f
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 315 130.9 Tm (Module B variance $25,123.87 \(40.2%\)) Tj ET
+0.31 0.365 0.584 rg 36 120.5 6 6 re f
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 45 120.9 Tm (Module C P&T candidates $2,715.54 \(4.3%\)) Tj ET
+0.796 0.835 0.882 rg 306 120.5 6 6 re f
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 315 120.9 Tm (Within benchmark, excused, or outside scope $28,757.34 \(46.0%\)) Tj ET
+0.796 0.835 0.882 RG 0.6 w 36 40 m 576 40 l S
+BT /F2 6.4 Tf 0.2 0.255 0.333 rg 1 0 0 1 451.149 30 Tm (Illustrative synthetic sample \267 Page 1 of 5) Tj ET
+BT /F1 6.4 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 30 Tm (Molecule Lineage \267 Release 20261206-01 \267 mlin_run_v1:0656e90e1d7c0ea0 \267 Zero-PHI local processing) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 21 Tm (Reference benchmark comparison only; not legal, ERISA, or medical advice.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 24777 >>
+stream
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 748 Tm (Independent Benefits Advisor) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 1 0 0 1 145.851 748 Tm (\267  Confidential Plan Sponsor Fiduciary Review) Tj ET
+BT /F3 6.4 Tf 0.122 0.294 0.6 rg 1 0 0 1 437.76 748 Tm (FLAGGED VARIANCES \267 MODULES A, B & C) Tj ET
+0.059 0.09 0.165 RG 1 w 36 742 m 576 742 l S
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 722 Tm (Highest-Impact Flagged Drug Variances \(Modules A, B & C\)) Tj ET
+BT /F2 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 450.338 722 Tm (Rows 1\22618 of 19 \267 $33,733.21 flagged) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 717 m 576 717 l S
+BT /F1 6.9 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 707.136 Tm (Flagged products ranked by variance to federal benchmark for the period. Each row totals one product under one benchmark basis: the dispensed NDC's CMS NADAC rate, its) Tj ET
+BT /F1 6.9 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 698.336 Tm (CMS Part B Payment Limit \(ASP + 6%\), or Medicaid SDUD \(Module A own-NDC benchmark variance\), the AB-rated generic CMS NADAC rate \(Module B\), or the 30-day) Tj ET
+BT /F1 6.9 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 689.536 Tm (same-ingredient generic benchmark \(Module C, separate P&T review\). CMS NADAC benchmarks include the $10.00/fill dispensing allowance; CMS Part B ASP and Medicaid) Tj ET
+BT /F1 6.9 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 680.736 Tm (SDUD rows carry none.) Tj ET
+0.945 0.961 0.976 rg 36 649.4 540 21.4 re f
+0.796 0.835 0.882 RG 0.6 w 36 649.4 m 576 649.4 l S
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 660.7 Tm (NDC / HCPCS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 660.7 Tm (DRUG NAME) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 188 660.7 Tm (MODULE &) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 188 653 Tm (BENCHMARK BASIS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 251.425 660.7 Tm (FILLS / QTY) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 301.698 660.7 Tm (GROSS PAID) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 397.196 660.7 Tm (FEDERAL) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 386.021 653 Tm (BENCHMARK) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 439.977 660.7 Tm (VARIANCE TO) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 442.021 653 Tm (BENCHMARK) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 660.7 Tm (FEDERAL CITATION) Tj ET
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 640.4 Tm (61958-220...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 640 Tm (Epclusa 400MG;100MG...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 632 Tm (SOFOSBUVIR and VELPAT...) Tj ET
+BT /F2 6.9 Tf 0.631 0.384 0.027 rg 1 0 0 1 188 640 Tm (Module B) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 631.9 Tm (AB Generic) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 624.3 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 639.9 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 631.9 Tm (28 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 304.972 639.9 Tm ($24,380.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 394.864 639.9 Tm ($7,794.72) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 631.9 Tm ($278.03/EA) Tj ET
+BT /F2 7 Tf 0.631 0.384 0.027 rg 1 0 0 1 446.972 639.9 Tm ($16,585.28) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 641.3 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 633.7 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 626.1 Tm (61958220101 \267 VA FSS price \267...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 619.8 m 576 619.8 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 610.8 Tm (68546-031...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 610.4 Tm (Copaxone 20MG/ML IN...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 602.4 Tm (GLATIRAMER) Tj ET
+BT /F2 6.9 Tf 0.631 0.384 0.027 rg 1 0 0 1 188 610.4 Tm (Module B) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 602.3 Tm (AB Generic) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 594.7 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 610.3 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.326 602.3 Tm (30 ML) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 610.3 Tm ($7,050.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 394.864 610.3 Tm ($1,200.04) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 397.65 602.3 Tm ($39.67/ML) Tj ET
+BT /F2 7 Tf 0.631 0.384 0.027 rg 1 0 0 1 450.864 610.3 Tm ($5,849.96) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 611.7 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 604.1 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 596.5 Tm (68546031730 \267 VA FSS price \267...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 590.2 m 576 590.2 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 581.2 Tm (62559-059...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 580.8 Tm (InnoPran XL 80MG CA...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 572.8 Tm (PROPRANOLOL) Tj ET
+BT /F2 6.9 Tf 0.31 0.365 0.584 rg 1 0 0 1 188 580.8 Tm (Module C) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 572.7 Tm (Formulation Sibling) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 580.7 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 264.988 572.7 Tm (30 days) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 580.7 Tm ($2,110.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 404.594 580.7 Tm ($15.48) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 397.644 572.7 Tm ($5.48/30 d) Tj ET
+BT /F2 7 Tf 0.31 0.365 0.584 rg 1 0 0 1 450.864 580.7 Tm ($2,094.52) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 582.1 Tm (CMS NADAC week 2026-11-25) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 574.5 Tm (NDC 62559059030 \267 VA FSS) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 566.9 Tm (price \267 NADAC generic...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 562.4 m 576 562.4 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 553.4 Tm (00078-069...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 553 Tm (ENTRESTO 97MG;103...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 545 Tm (SACUBITRIL and VALSART...) Tj ET
+BT /F2 6.9 Tf 0.631 0.384 0.027 rg 1 0 0 1 188 553 Tm (Module B) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 544.9 Tm (AB Generic) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 537.3 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 552.9 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 266.32 544.9 Tm (180 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 552.9 Tm ($2,040.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 400.702 552.9 Tm ($114.47) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 544.9 Tm ($0.5804/EA) Tj ET
+BT /F2 7 Tf 0.631 0.384 0.027 rg 1 0 0 1 450.864 552.9 Tm ($1,925.53) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 554.3 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 546.7 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 539.1 Tm (00078069620 \267 VA FSS price \267...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 532.8 m 576 532.8 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 523.8 Tm (72626-270...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 523.4 Tm (Sofosbuvir and Velpat...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 515.4 Tm (SOFOSBUVIR and VELPAT...) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 523.4 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 515.3 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 507.7 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 523.3 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 515.3 Tm (28 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 523.3 Tm ($9,480.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 394.864 523.3 Tm ($7,794.72) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 515.3 Tm ($278.03/EA) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 450.864 523.3 Tm ($1,685.28) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 524.7 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 517.1 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 509.5 Tm (72626270101 \267 VA FSS price) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 503.2 m 576 503.2 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 494.2 Tm (00378-692...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 493.8 Tm (Abiraterone Acetate 25...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 485.8 Tm (ABIRATERONE) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 493.8 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 485.7 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 478.1 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 493.7 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 266.32 485.7 Tm (120 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 493.7 Tm ($1,180.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 400.702 493.7 Tm ($102.90) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 485.7 Tm ($0.7741/EA) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 450.864 493.7 Tm ($1,077.10) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 495.1 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 487.5 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 479.9 Tm (00378692078 \267 VA FSS price \267...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 473.6 m 576 473.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 464.6 Tm (00378-427...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 464.2 Tm (Ambrisentan 10MG TA...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 456.2 Tm (AMBRISENTAN) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 464.2 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 456.1 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 448.5 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 464.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 456.1 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 464.1 Tm ($1,320.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 400.702 464.1 Tm ($250.74) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 401.316 456.1 Tm ($8.02/EA) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 450.864 464.1 Tm ($1,069.26) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 465.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 457.9 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 450.3 Tm (00378427193 \267 FDA Orange...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 444 m 576 444 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 435 Tm (00480-449...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 434.6 Tm (Tasimelteon 20MG CA...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 426.6 Tm (TASIMELTEON) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 434.6 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 426.5 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 418.9 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 434.5 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 426.5 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 434.5 Tm ($7,240.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 394.864 434.5 Tm ($6,416.83) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 426.5 Tm ($213.56/EA) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 456.702 434.5 Tm ($823.17) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 435.9 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 428.3 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 420.7 Tm (00480449056 \267 FDA Orange...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 414.4 m 576 414.4 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 405.4 Tm (00078-065...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 405 Tm (ENTRESTO 24MG;26M...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 397 Tm (SACUBITRIL and VALSART...) Tj ET
+BT /F2 6.9 Tf 0.631 0.384 0.027 rg 1 0 0 1 188 405 Tm (Module B) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 396.9 Tm (AB Generic) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 389.3 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 404.9 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 396.9 Tm (60 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 314.702 404.9 Tm ($652.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 404.594 404.9 Tm ($40.12) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 396.9 Tm ($0.5020/EA) Tj ET
+BT /F2 7 Tf 0.631 0.384 0.027 rg 1 0 0 1 456.702 404.9 Tm ($611.88) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 406.3 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 398.7 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 391.1 Tm (00078065920 \267 VA FSS price \267...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 384.8 m 576 384.8 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 375.8 Tm (50458-056...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 367.8 Tm (HCPCS J2426) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 375.4 Tm (INVEGA SUSTENNA 11...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 367.4 Tm (PALIPERIDONE) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 375.4 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 367.3 Tm (CMS Part B ASP) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 375.3 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 261.652 367.3 Tm (117 units) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 375.3 Tm ($2,240.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 394.864 375.3 Tm ($1,806.13) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 396.312 367.3 Tm ($15.44/unit) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 456.702 375.3 Tm ($433.87) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 376.7 Tm (cms_partb_asp:2026Q4:rate:) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 369.1 Tm (October 2026 Medicare Part B) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 361.5 Tm (Payment Limit File...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 357 m 576 357 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 348 Tm (68025-009...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 347.6 Tm (RELEXXII 54MG TABL...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 339.6 Tm (METHYLPHENIDATE) Tj ET
+BT /F2 6.9 Tf 0.31 0.365 0.584 rg 1 0 0 1 188 347.6 Tm (Module C) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 339.5 Tm (Formulation Sibling) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 347.5 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 264.988 339.5 Tm (30 days) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 314.702 347.5 Tm ($398.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 404.594 347.5 Tm ($33.95) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.308 339.5 Tm ($23.95/30 d) Tj ET
+BT /F2 7 Tf 0.31 0.365 0.584 rg 1 0 0 1 456.702 347.5 Tm ($364.05) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 348.9 Tm (CMS NADAC week 2026-11-25) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 341.3 Tm (NDC 68025009830 \267 VA FSS) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 333.7 Tm (price \267 NADAC generic...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 329.2 m 576 329.2 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 320.2 Tm (00093-110...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 319.8 Tm (Teriparatide 0.56MG/2....) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 311.8 Tm (TERIPARATIDE) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 319.8 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 311.7 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 304.1 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 319.7 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 264.322 311.7 Tm (2.24 ML) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 319.7 Tm ($1,385.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 394.864 319.7 Tm ($1,069.68) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.314 311.7 Tm ($473.07/ML) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 456.702 319.7 Tm ($315.32) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 321.1 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 313.5 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 305.9 Tm (00093110616 \267 FDA Orange...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 299.6 m 576 299.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 290.6 Tm (70539-040...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 290.2 Tm (Binosto EQ 70MG BAS...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 282.2 Tm (ALENDRONIC ACID) Tj ET
+BT /F2 6.9 Tf 0.31 0.365 0.584 rg 1 0 0 1 188 290.2 Tm (Module C) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 282.1 Tm (Formulation Sibling) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 290.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 264.988 282.1 Tm (28 days) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 314.702 290.1 Tm ($268.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 404.594 290.1 Tm ($11.03) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 397.644 282.1 Tm ($1.10/30 d) Tj ET
+BT /F2 7 Tf 0.31 0.365 0.584 rg 1 0 0 1 456.702 290.1 Tm ($256.97) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 291.5 Tm (CMS NADAC week 2026-11-25) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 283.9 Tm (NDC 70539040000 \267 NADAC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 276.3 Tm (generic tablet-oral NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 271.8 m 576 271.8 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 262.8 Tm (00378-208...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 262.4 Tm (Dexlansoprazole 60MG...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 254.4 Tm (DEXLANSOPRAZOLE) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 262.4 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 254.3 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 246.7 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 262.3 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 254.3 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 314.702 262.3 Tm ($345.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 400.702 262.3 Tm ($121.21) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 401.316 254.3 Tm ($3.71/EA) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 456.702 262.3 Tm ($223.79) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 263.7 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 256.1 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 248.5 Tm (00378208693 \267 FDA Orange...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 242.2 m 576 242.2 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 233.2 Tm (00023-320...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 232.8 Tm (LUMIGAN 0.01% SOLU...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 224.8 Tm (BIMATOPROST) Tj ET
+BT /F2 6.9 Tf 0.631 0.384 0.027 rg 1 0 0 1 188 232.8 Tm (Module B) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 224.7 Tm (AB Generic) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 217.1 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 232.7 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 267.658 224.7 Tm (2.5 ML) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 314.702 232.7 Tm ($268.40) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 400.702 232.7 Tm ($117.18) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 397.65 224.7 Tm ($42.87/ML) Tj ET
+BT /F2 7 Tf 0.631 0.384 0.027 rg 1 0 0 1 456.702 232.7 Tm ($151.22) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 234.1 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 226.5 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 218.9 Tm (00023320503 \267 VA FSS price \267...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 212.6 m 576 212.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 203.6 Tm (72266-015...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 195.6 Tm (HCPCS J1335) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 203.2 Tm (Ertapenem EQ 1GM B...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 195.2 Tm (ERTAPENEM) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 203.2 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 195.1 Tm (CMS Part B ASP) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 203.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 264.988 195.1 Tm (14 units) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 314.702 203.1 Tm ($186.20) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 404.594 203.1 Tm ($81.56) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 399.648 195.1 Tm ($5.83/unit) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 456.702 203.1 Tm ($104.64) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 204.5 Tm (cms_partb_asp:2026Q4:rate:) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 196.9 Tm (October 2026 Medicare Part B) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 189.3 Tm (Payment Limit File...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 184.8 m 576 184.8 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 175.8 Tm (00169-418...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 175.4 Tm (Ozempic 2MG/3ML \(0.6...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 167.4 Tm (SEMAGLUTIDE) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 175.4 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 167.3 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 159.7 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 175.3 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 272.662 167.3 Tm (3 ML) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 308.864 175.3 Tm ($1,105.40) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 394.864 175.3 Tm ($1,006.07) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.314 167.3 Tm ($332.02/ML) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 460.594 175.3 Tm ($99.33) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 176.7 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 169.1 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 161.5 Tm (00169418113 \267 VA FSS price) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 155.2 m 576 155.2 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 146.2 Tm (00378-668...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 145.8 Tm (Pantoprazole Sodium...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 137.8 Tm (PANTOPRAZOLE) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 145.8 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 137.7 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 130.1 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 145.7 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 137.7 Tm (90 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 318.594 145.7 Tm ($48.60) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 404.594 145.7 Tm ($13.31) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 137.7 Tm ($0.0367/EA) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 460.594 145.7 Tm ($35.29) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 147.1 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 139.5 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 131.9 Tm (00378668977 \267 FDA Orange...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 125.6 m 576 125.6 l S
+BT /F1 6.1 Tf 0.392 0.455 0.545 rg 1 0 0 1 451.566 116.6 Tm (Continued on next page \(1 remaining product\)) Tj ET
+0.796 0.835 0.882 RG 0.6 w 36 40 m 576 40 l S
+BT /F2 6.4 Tf 0.2 0.255 0.333 rg 1 0 0 1 451.149 30 Tm (Illustrative synthetic sample \267 Page 2 of 5) Tj ET
+BT /F1 6.4 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 30 Tm (Molecule Lineage \267 Release 20261206-01 \267 mlin_run_v1:0656e90e1d7c0ea0 \267 Zero-PHI local processing) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 21 Tm (Reference benchmark comparison only; not legal, ERISA, or medical advice.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4619 >>
+stream
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 748 Tm (Independent Benefits Advisor) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 1 0 0 1 145.851 748 Tm (\267  Confidential Plan Sponsor Fiduciary Review) Tj ET
+BT /F3 6.4 Tf 0.122 0.294 0.6 rg 1 0 0 1 391.68 748 Tm (FLAGGED VARIANCES \267 MODULES A, B & C \(CONTINUED\)) Tj ET
+0.059 0.09 0.165 RG 1 w 36 742 m 576 742 l S
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 722 Tm (Highest-Impact Flagged Drug Variances \(Continued\)) Tj ET
+BT /F2 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 469.159 722 Tm (Rows 19\22619 of 19 \267 19 products) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 717 m 576 717 l S
+0.945 0.961 0.976 rg 36 689.6 540 21.4 re f
+0.796 0.835 0.882 RG 0.6 w 36 689.6 m 576 689.6 l S
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 700.9 Tm (NDC / HCPCS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 700.9 Tm (DRUG NAME) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 188 700.9 Tm (MODULE &) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 188 693.2 Tm (BENCHMARK BASIS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 251.425 700.9 Tm (FILLS / QTY) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 301.698 700.9 Tm (GROSS PAID) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 397.196 700.9 Tm (FEDERAL) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 386.021 693.2 Tm (BENCHMARK) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 439.977 700.9 Tm (VARIANCE TO) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 442.021 693.2 Tm (BENCHMARK) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 700.9 Tm (FEDERAL CITATION) Tj ET
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 680.6 Tm (00904-710...) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 680.2 Tm (Ezetimibe 10MG TABL...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 98 672.2 Tm (EZETIMIBE) Tj ET
+BT /F2 6.9 Tf 0.122 0.294 0.6 rg 1 0 0 1 188 680.2 Tm (Module A) Tj ET
+BT /F1 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 188 672.1 Tm (CMS NADAC) Tj ET
+BT /F1 5.6 Tf 0.059 0.463 0.431 rg 1 0 0 1 188 664.5 Tm (Date-of-service rate) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 273.554 680.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 269.656 672.1 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 318.594 680.1 Tm ($38.75) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 404.594 680.1 Tm ($12.00) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 394.644 672.1 Tm ($0.0667/EA) Tj ET
+BT /F2 7 Tf 0.122 0.294 0.6 rg 1 0 0 1 460.594 680.1 Tm ($26.75) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 681.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 673.9 Tm (date-of-service rate\) NDC) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 490 666.3 Tm (00904710304 \267 FDA Orange...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 660 m 576 660 l S
+0.059 0.09 0.165 RG 0.8 w 36 660 m 576 660 l S
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 650.5 Tm (All flagged) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 98 650.5 Tm (19 products) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 264.209 650.5 Tm (19 fills) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 304.972 650.5 Tm ($61,735.35) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 390.972 650.5 Tm ($28,002.14) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 446.972 650.5 Tm ($33,733.21) Tj ET
+0.059 0.09 0.165 RG 0.8 w 36 646 m 576 646 l S
+0.973 0.98 0.988 rg 0.796 0.835 0.882 RG 0.4 w 36 620 540 22 re B
+0.122 0.294 0.6 rg 36 620 2 22 re f
+BT /F2 6.2 Tf 0.118 0.161 0.231 rg 1 0 0 1 43 635 Tm (Subtotals reconciliation: Exportable flagged variance \(in CSV\) $33,733.21 + View-only biologic variance \(on-screen only; excluded from CSV per FDA Purple Book terms\) $0.00 =) Tj ET
+BT /F1 6.2 Tf 0.118 0.161 0.231 rg 1 0 0 1 43 627 Tm (Total flagged benchmark variance $33,733.21 \267 Unscored / out-of-scope spend $0.00.) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 36 610.916 Tm (Module C compares distinct dosage forms of one active ingredient as P&T formulary review candidates \(reported separately from the Modules A + B total\). FDA does not rate distinct dosage forms) Tj ET
+BT /F1 6.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 36 603.116 Tm (as therapeutic equivalents.) Tj ET
+0.796 0.835 0.882 RG 0.6 w 36 40 m 576 40 l S
+BT /F2 6.4 Tf 0.2 0.255 0.333 rg 1 0 0 1 451.149 30 Tm (Illustrative synthetic sample \267 Page 3 of 5) Tj ET
+BT /F1 6.4 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 30 Tm (Molecule Lineage \267 Release 20261206-01 \267 mlin_run_v1:0656e90e1d7c0ea0 \267 Zero-PHI local processing) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 21 Tm (Reference benchmark comparison only; not legal, ERISA, or medical advice.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 17891 >>
+stream
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 748 Tm (Independent Benefits Advisor) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 1 0 0 1 145.851 748 Tm (\267  Confidential Plan Sponsor Fiduciary Review) Tj ET
+BT /F3 6.4 Tf 0.122 0.294 0.6 rg 1 0 0 1 445.44 748 Tm (REBATE SENSITIVITY & CONTROL PROOF) Tj ET
+0.059 0.09 0.165 RG 1 w 36 742 m 576 742 l S
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 722 Tm (Manufacturer Rebate Offset Sensitivity Matrix) Tj ET
+BT /F2 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 332.676 722 Tm (Eligible brand spend $40,511.80 \267 Generic 0%-rebate variance $5,360.60) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 717 m 576 717 l S
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 707.292 Tm (Claims files report point-of-sale gross paid amounts before retrospective manufacturer rebates. The matrix applies illustrative 0%, 25%, 40% and 55% rebate sensitivity to eligible) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 698.692 Tm (single-source Module A brands and Module B & C brand/formulary spend. Generic own-NDC benchmark variance carries strictly 0% manufacturer rebate and stays unchanged in) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 690.092 Tm (every row.) Tj ET
+0.945 0.961 0.976 rg 36 660.8 540 21.4 re f
+0.796 0.835 0.882 RG 0.6 w 36 660.8 m 576 660.8 l S
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 672.1 Tm (ASSUMED BRAND REBATE) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 160.15 672.1 Tm (ELIGIBLE BRAND) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 167.257 664.4 Tm (GROSS SPEND) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 251.5 672.1 Tm (ASSUMED) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 231.163 664.4 Tm (REBATE OFFSET) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 319.096 672.1 Tm (REMAINING) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 298.429 664.4 Tm (BRAND VARIANCE) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 380.36 672.1 Tm (OWN-NDC GENERIC) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 366.8 664.4 Tm (VARIANCE \(0% REBATE\)) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 463.2 672.1 Tm (NET REMAINING) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 480.146 664.4 Tm (VARIANCE) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 532.679 672.1 Tm (% OF GROSS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 550.986 664.4 Tm (SPEND) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 651.1 Tm (0% brand rebate) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 643.1 Tm (Point-of-sale gross baseline) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 175.971 651.1 Tm ($40,511.80) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 263.986 651.1 Tm ($0.00) Tj ET
+BT /F1 7.2 Tf 0.631 0.384 0.027 rg 1 0 0 1 317.971 651.1 Tm ($28,372.61) Tj ET
+BT /F1 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 407.974 651.1 Tm ($5,360.60) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 475.971 651.1 Tm ($33,733.21) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 551.588 651.1 Tm (54.0%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 638.6 m 576 638.6 l S
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 628.9 Tm (25% brand rebate) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 175.971 628.9 Tm ($40,511.80) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 243.574 628.9 Tm (-$10,127.95) Tj ET
+BT /F1 7.2 Tf 0.631 0.384 0.027 rg 1 0 0 1 317.971 628.9 Tm ($18,244.66) Tj ET
+BT /F1 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 407.974 628.9 Tm ($5,360.60) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 475.971 628.9 Tm ($23,605.26) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 551.588 628.9 Tm (37.8%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 624.4 m 576 624.4 l S
+0.973 0.98 0.988 rg 36 602.2 540 22.2 re f
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 614.7 Tm (40% brand rebate) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 606.7 Tm (Illustrative mid-market tier) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 175.971 614.7 Tm ($40,511.80) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 243.574 614.7 Tm (-$16,204.72) Tj ET
+BT /F1 7.2 Tf 0.631 0.384 0.027 rg 1 0 0 1 317.971 614.7 Tm ($12,167.89) Tj ET
+BT /F1 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 407.974 614.7 Tm ($5,360.60) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 475.971 614.7 Tm ($17,528.49) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 551.588 614.7 Tm (28.0%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 602.2 m 576 602.2 l S
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 592.5 Tm (55% brand rebate) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 175.971 592.5 Tm ($40,511.80) Tj ET
+BT /F1 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 243.574 592.5 Tm (-$22,281.49) Tj ET
+BT /F1 7.2 Tf 0.631 0.384 0.027 rg 1 0 0 1 321.974 592.5 Tm ($6,091.12) Tj ET
+BT /F1 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 407.974 592.5 Tm ($5,360.60) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 475.971 592.5 Tm ($11,451.72) Tj ET
+BT /F2 7.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 551.588 592.5 Tm (18.3%) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 588 m 576 588 l S
+1 1 1 rg 0.886 0.91 0.941 RG 0.5 w 36 494 540 86 re B
+BT /F2 6.6 Tf 0.118 0.161 0.231 rg 1 0 0 1 44 564.4 Tm (0% brand rebate) Tj ET
+0.945 0.961 0.976 rg 132 562 300 10 re f
+0.122 0.294 0.6 rg 132 562 47.673 10 re f
+0.631 0.384 0.027 rg 179.673 562 252.327 10 re f
+BT /F2 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 438 564.4 Tm ($33,733.21 \(54.0%\)) Tj ET
+BT /F2 6.6 Tf 0.118 0.161 0.231 rg 1 0 0 1 44 549.4 Tm (25% brand rebate) Tj ET
+0.945 0.961 0.976 rg 132 547 300 10 re f
+0.122 0.294 0.6 rg 132 547 47.673 10 re f
+0.631 0.384 0.027 rg 179.673 547 162.255 10 re f
+BT /F2 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 347.929 549.4 Tm ($23,605.26 \(37.8%\)) Tj ET
+BT /F2 6.6 Tf 0.118 0.161 0.231 rg 1 0 0 1 44 534.4 Tm (40% brand rebate) Tj ET
+0.945 0.961 0.976 rg 132 532 300 10 re f
+0.122 0.294 0.6 rg 132 532 47.673 10 re f
+0.631 0.384 0.027 rg 179.673 532 108.213 10 re f
+BT /F2 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 293.886 534.4 Tm ($17,528.49 \(28.0%\)) Tj ET
+BT /F2 6.6 Tf 0.118 0.161 0.231 rg 1 0 0 1 44 519.4 Tm (55% brand rebate) Tj ET
+0.945 0.961 0.976 rg 132 517 300 10 re f
+0.122 0.294 0.6 rg 132 517 47.673 10 re f
+0.631 0.384 0.027 rg 179.673 517 54.17 10 re f
+BT /F2 6.6 Tf 0.059 0.09 0.165 rg 1 0 0 1 239.844 519.4 Tm ($11,451.72 \(18.3%\)) Tj ET
+0.122 0.294 0.6 rg 132 501 6 6 re f
+BT /F1 6 Tf 0.2 0.255 0.333 rg 1 0 0 1 142 501.4 Tm (Own-NDC generic variance \(0% rebate\)) Tj ET
+0.631 0.384 0.027 rg 294 501 6 6 re f
+BT /F1 6 Tf 0.2 0.255 0.333 rg 1 0 0 1 304 501.4 Tm (Eligible brand variance after rebate \(single-source Mod A + Mod B/C\)) Tj ET
+0.973 0.98 0.988 rg 0.796 0.835 0.882 RG 0.5 w 36 447.2 540 40.8 re B
+0.631 0.384 0.027 rg 36 447.2 2.4 40.8 re f
+BT /F2 6.2 Tf 0.631 0.384 0.027 rg 1 0 0 1 46 477.5 Tm (READING FOR RENEWAL REVIEW) Tj ET
+BT /F1 6.8 Tf 0.118 0.161 0.231 rg 1 0 0 1 46 468 Tm (At an illustrative 55% assumed rebate on eligible brand spend \(single-source Module A brands and Modules B & C, an offset of $22,281.49\), $11,451.72 \(18.3% of gross) Tj ET
+BT /F1 6.8 Tf 0.118 0.161 0.231 rg 1 0 0 1 46 459.4 Tm (spend\) remains above federal benchmarks, of which $5,360.60 is generic own-NDC benchmark variance that manufacturer rebates do not reach. Rebate rates here are) Tj ET
+BT /F1 6.8 Tf 0.118 0.161 0.231 rg 1 0 0 1 46 450.8 Tm (illustrative assumptions, not contract terms: NDC-level rebate attribution from the PBM replaces them.) Tj ET
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 425.2 Tm (Zero-Dollar Control Fills \(DAW / Shortage\) \267 $0.00 Variance) Tj ET
+BT /F2 7.2 Tf 0.059 0.463 0.431 rg 1 0 0 1 469.555 425.2 Tm (8 control claims \267 $0.00 flagged) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 420.2 m 576 420.2 l S
+BT /F1 6.7 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 410.648 Tm (Claims held at $0.00 comprise DAW 1/7/8 brand-mandated controls \(1 prescriber, statutory or no-generic brand fill paid within the brand's own benchmark\), 1 brand fill matching an) Tj ET
+BT /F1 6.7 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 402.248 Tm (active FDA unavailable drug shortage record, and 6 claims adjudicated at or below the applicable federal benchmark. FDA REMS program indicators are badged on product rows for) Tj ET
+BT /F1 6.7 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 393.848 Tm (clinical context only and do not excuse pricing variance at $0.00.) Tj ET
+0.945 0.961 0.976 rg 36 363.6 540 21.4 re f
+0.796 0.835 0.882 RG 0.6 w 36 363.6 m 576 363.6 l S
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 40 374.9 Tm (NDC / HCPCS) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 374.9 Tm (DRUG NAME) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 374.9 Tm (CONTROL CLASSIFICATION) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 303.425 374.9 Tm (FILLS / QTY) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 353.698 374.9 Tm (GROSS PAID) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 417.196 374.9 Tm (FEDERAL) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 406.021 367.2 Tm (BENCHMARK) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 456.177 374.9 Tm (FLAGGED) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 454.146 367.2 Tm (VARIANCE) Tj ET
+BT /F2 6.1 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 374.9 Tm (FEDERAL CITATION) Tj ET
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 354.6 Tm (59417-0107-10) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 354.2 Tm (Vyvanse 70MG CAPSULE) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 346.2 Tm (LISDEXAMFETAMINE) Tj ET
+BT /F2 6.7 Tf 0.631 0.384 0.027 rg 1 0 0 1 202 354.4 Tm (FDA supply constraint) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 346.4 Tm (Excused: FDA shortage record) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 354.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 346.1 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 366.702 354.1 Tm ($402.50) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 420.702 354.1 Tm ($402.50) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 354.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 355.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 347.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 341.6 m 576 341.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 332.6 Tm (00006-0112-31) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 332.2 Tm (JANUVIA EQ 50MG BASE...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 324.2 Tm (SITAGLIPTIN) Tj ET
+BT /F2 6.7 Tf 0.059 0.463 0.431 rg 1 0 0 1 202 332.4 Tm (DAW 1 prescriber-mandated) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 324.4 Tm (Control \267 CMS NADAC) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 332.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 324.1 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 366.702 332.1 Tm ($316.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 420.702 332.1 Tm ($326.56) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 332.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 333.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 325.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 319.6 m 576 319.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 310.6 Tm (00480-8690-98) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 310.2 Tm (Levothyroxine sodium 0.0...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 302.2 Tm (LEVOTHYROXINE) Tj ET
+BT /F2 6.7 Tf 0.059 0.463 0.431 rg 1 0 0 1 202 310.4 Tm (Within NADAC + $10/fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 302.4 Tm (Control \267 CMS NADAC) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 310.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 302.1 Tm (90 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 374.486 310.1 Tm ($9.80) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 424.594 310.1 Tm ($14.21) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 310.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 311.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 303.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 297.6 m 576 297.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 288.6 Tm (00093-5056-98) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 288.2 Tm (Atorvastatin Calcium EQ 1...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 280.2 Tm (ATORVASTATIN) Tj ET
+BT /F2 6.7 Tf 0.059 0.463 0.431 rg 1 0 0 1 202 288.4 Tm (Within NADAC + $10/fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 280.4 Tm (Control \267 CMS NADAC) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 288.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 280.1 Tm (90 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 374.486 288.1 Tm ($7.40) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 424.594 288.1 Tm ($12.05) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 288.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 289.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 281.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 275.6 m 576 275.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 266.6 Tm (00378-7185-05) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 266.2 Tm (Metformin Hydrochloride 5...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 258.2 Tm (METFORMIN) Tj ET
+BT /F2 6.7 Tf 0.059 0.463 0.431 rg 1 0 0 1 202 266.4 Tm (Within NADAC + $10/fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 258.4 Tm (Control \267 CMS NADAC) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 266.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 258.1 Tm (60 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 374.486 266.1 Tm ($6.10) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 424.594 266.1 Tm ($10.89) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 266.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 267.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 259.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 253.6 m 576 253.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 244.6 Tm (00904-7048-61) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 244.2 Tm (Losartan Potassium 50MG...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 236.2 Tm (LOSARTAN) Tj ET
+BT /F2 6.7 Tf 0.059 0.463 0.431 rg 1 0 0 1 202 244.4 Tm (Within NADAC + $10/fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 236.4 Tm (Control \267 CMS NADAC) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 244.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 236.1 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 374.486 244.1 Tm ($5.20) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 424.594 244.1 Tm ($11.01) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 244.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 245.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 237.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 231.6 m 576 231.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 222.6 Tm (00591-0406-01) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 222.2 Tm (Lisinopril 5MG TABLET) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 214.2 Tm (LISINOPRIL) Tj ET
+BT /F2 6.7 Tf 0.059 0.463 0.431 rg 1 0 0 1 202 222.4 Tm (Within NADAC + $10/fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 214.4 Tm (Control \267 CMS NADAC) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 222.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 214.1 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 374.486 222.1 Tm ($4.20) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 424.594 222.1 Tm ($10.43) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 222.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 223.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 215.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 209.6 m 576 209.6 l S
+BT /F3 6.5 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 200.6 Tm (00480-7167-10) Tj ET
+BT /F2 6.9 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 200.2 Tm (Amlodipine Besylate EQ 5...) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 100 192.2 Tm (AMLODIPINE) Tj ET
+BT /F2 6.7 Tf 0.059 0.463 0.431 rg 1 0 0 1 202 200.4 Tm (Within NADAC + $10/fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 202 192.4 Tm (Control \267 CMS NADAC) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 325.554 200.1 Tm (1 fill) Tj ET
+BT /F1 6 Tf 0.278 0.333 0.412 rg 1 0 0 1 321.656 192.1 Tm (30 EA) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 374.486 200.1 Tm ($4.00) Tj ET
+BT /F1 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 424.594 200.1 Tm ($10.30) Tj ET
+BT /F2 7 Tf 0.059 0.463 0.431 rg 1 0 0 1 468.486 200.1 Tm ($0.00) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 201.5 Tm (CMS NADAC \(2026) Tj ET
+BT /F1 5.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 494 193.9 Tm (date-of-service rate\) NDC...) Tj ET
+0.886 0.91 0.941 RG 0.4 w 36 187.6 m 576 187.6 l S
+0.059 0.09 0.165 RG 0.8 w 36 187.6 m 576 187.6 l S
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 40 178.1 Tm (All controls) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 100 178.1 Tm (8 claims) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 366.702 178.1 Tm ($755.20) Tj ET
+BT /F2 7 Tf 0.059 0.09 0.165 rg 1 0 0 1 468.486 178.1 Tm ($0.00) Tj ET
+0.059 0.09 0.165 RG 0.8 w 36 173.6 m 576 173.6 l S
+0.796 0.835 0.882 RG 0.6 w 36 40 m 576 40 l S
+BT /F2 6.4 Tf 0.2 0.255 0.333 rg 1 0 0 1 451.149 30 Tm (Illustrative synthetic sample \267 Page 4 of 5) Tj ET
+BT /F1 6.4 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 30 Tm (Molecule Lineage \267 Release 20261206-01 \267 mlin_run_v1:0656e90e1d7c0ea0 \267 Zero-PHI local processing) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 21 Tm (Reference benchmark comparison only; not legal, ERISA, or medical advice.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 10965 >>
+stream
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 748 Tm (Independent Benefits Advisor) Tj ET
+BT /F1 7.4 Tf 0.278 0.333 0.412 rg 1 0 0 1 145.851 748 Tm (\267  Confidential Plan Sponsor Fiduciary Review) Tj ET
+BT /F3 6.4 Tf 0.122 0.294 0.6 rg 1 0 0 1 418.56 748 Tm (METHODOLOGY, SOURCE LINEAGE & ATTESTATION) Tj ET
+0.059 0.09 0.165 RG 1 w 36 742 m 576 742 l S
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 722 Tm (Methodology & Federal Source Lineage) Tj ET
+BT /F2 7.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 449.971 722 Tm (Independent benchmark comparison) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 717 m 576 717 l S
+1 1 1 rg 0.796 0.835 0.882 RG 0.5 w 36 647 265 64 re B
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 44 699.5 Tm (1. One module per claim) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 690.104 Tm (Each net claim is compared once, so totals never double-count. Module B compares) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 681.904 Tm (non-DAW-1 brand fills with the AB-rated generic rate in FDA's Orange Book, after a) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 673.704 Tm (check against FDA drug shortage records. Module C lists brand fills on distinct dosage) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 665.504 Tm (forms as separate P&T formulary review candidates. Module A compares every other) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 657.304 Tm (fill with the dispensed product's own published rate.) Tj ET
+1 1 1 rg 0.796 0.835 0.882 RG 0.5 w 311 647 265 64 re B
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 319 699.5 Tm (2. Benchmark basis and date of service) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 690.104 Tm (Module A uses CMS NADAC for the dispensed NDC. Where CMS publishes no) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 681.904 Tm (NADAC rate, it uses the CMS Part B Payment Limit \(ASP + 6%, by HCPCS code or) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 673.704 Tm (converted to the NDC package\), then CMS Medicaid SDUD national reimbursement) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 665.504 Tm (per unit before rebates. Statutory federal VA FSS rates are held out of commercial) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 657.304 Tm (ERISA variance totals. With a history pack loaded, CMS NADAC and ASP rates mat...) Tj ET
+1 1 1 rg 0.796 0.835 0.882 RG 0.5 w 36 576 265 64 re B
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 44 628.5 Tm (3. $10.00 per fill dispensing allowance) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 619.104 Tm (CMS NADAC benchmarks add a flat $10.00 per fill to the published acquisition cost, in) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 610.904 Tm (line with cost-plus pharmacy reimbursement. CMS Part B ASP carries no dispensing) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 602.704 Tm (allowance, and CMS Medicaid SDUD reimbursement already includes the dispensing) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 594.504 Tm (fee. A claim paid at or below its benchmark records $0.00 and never offsets a claim) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 44 586.304 Tm (paid above benchmark.) Tj ET
+1 1 1 rg 0.796 0.835 0.882 RG 0.5 w 311 576 265 64 re B
+BT /F2 7.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 319 628.5 Tm (4. Claims hygiene and unit alignment) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 619.104 Tm (Before scoring, reversed, rejected and multi-ingredient compound rows are excluded) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 610.904 Tm (or netted: 30 input rows, 2 reversed rows netted, 0 invalid rows skipped, 27 net claims.) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 602.704 Tm (Explicit units must match the benchmark unit, while blank units infer unambiguous) Tj ET
+BT /F1 6.5 Tf 0.2 0.255 0.333 rg 1 0 0 1 319 594.504 Tm (package units where safe; 0 claims with an unconfirmed unit are left unscored.) Tj ET
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 556 Tm (Zero-PHI Browser Processing Attestation) Tj ET
+BT /F2 7.2 Tf 0.059 0.463 0.431 rg 1 0 0 1 390.362 556 Tm (7 HIPAA columns dropped \267 0 bytes of PHI transmitted) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 551 m 576 551 l S
+BT /F2 6.3 Tf 0.059 0.463 0.431 rg 1 0 0 1 36 541.5 Tm (100% Client-Side Browser Execution \267 Zero Server Transmission \267 HIPAA Direct Identifiers & Sub-Year Dates Stripped on Export) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 533.37 Tm (The claims were read, scrubbed and scored inside one browser tab, and this PDF was assembled in that same tab. No claim row, member or prescriber identifier, plan name or) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 524.87 Tm (advisor name was sent to a server. Before scoring, the scrubber discarded every column it does not need, including 7 HIPAA Safe Harbor identifier columns \(7 columns dropped in) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 516.37 Tm (all\). In memory, each fill date selects the CMS NADAC edition week and CMS Part B ASP quarter in effect on the date of service. This report carries no fill date, no fill week and no) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 507.87 Tm (edition date span: it states the claim period and every date-of-service citation by calendar year.) Tj ET
+BT /F3 6.1 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 499.072 Tm (Identifier columns dropped: Member_Name, DOB, SSN, Member_ID, Rx_Number, Prescriber_NPI, Pharmacy_NCPDP.) Tj ET
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 478.4 Tm (Federal Source Editions) Tj ET
+BT /F2 7.2 Tf 0.278 0.333 0.412 rg 1 0 0 1 275.962 478.4 Tm (CMS NADAC \267 VA FSS \267 CMS Part B ASP \267 FDA Orange Book \267 openFDA Drug Shortages) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 473.4 m 576 473.4 l S
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 462.4 Tm (LINEAGE RELEASE) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 453.9 Tm (20261206-01 \(500 NDCs loaded\)) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 216 462.4 Tm (CMS NADAC SURVEY EDITION) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 216 453.9 Tm (2026-11-25 \(weekly file\)) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 396 462.4 Tm (VA FSS SCHEDULE EDITION) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 396 453.9 Tm (2026-12-01) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 442.4 Tm (DATE-OF-SERVICE CMS NADAC HISTORY) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 433.9 Tm (2024-01-01 to 2026-11-25 \267 22 claims matched) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 216 442.4 Tm (CMS PART B PAYMENT LIMIT \(ASP + 6%\)) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 216 433.9 Tm (2 claims scored \267 HCPCS J1335, J2426) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 396 442.4 Tm (CMS MEDICAID SDUD) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 396 433.9 Tm (No claim scored on this basis) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 422.4 Tm (FDA ORANGE BOOK) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 413.9 Tm (Therapeutic equivalence and ANDA records) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 216 422.4 Tm (FDA DRUG SHORTAGES) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 216 413.9 Tm (openFDA records with unavailable status) Tj ET
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 396 422.4 Tm (PACKAGE SIZE AUTHORITY) Tj ET
+BT /F1 6.7 Tf 0.059 0.09 0.165 rg 1 0 0 1 396 413.9 Tm (FDA NDC Directory package records) Tj ET
+BT /F2 10.4 Tf 0.059 0.09 0.165 rg 1 0 0 1 36 390.4 Tm (CAA 2021 / ERISA Fiduciary Review Context) Tj ET
+0.059 0.09 0.165 RG 0.9 w 36 385.4 m 576 385.4 l S
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 375.77 Tm (ERISA section 404\(a\)\(1\) requires plan fiduciaries to act prudently and to defray only reasonable expenses of administering the plan. The Consolidated Appropriations Act, 2021) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 367.27 Tm (added compensation disclosure duties for brokers and consultants to group health plans \(section 202, amending ERISA section 408\(b\)\(2\)\) and annual reporting on pharmacy) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 358.77 Tm (benefits and drug costs \(section 204\). This report gives a plan sponsor a comparison of paid amounts with published federal benchmarks, with a federal citation on every itemized) Tj ET
+BT /F1 6.8 Tf 0.2 0.255 0.333 rg 1 0 0 1 36 350.27 Tm (row, to support that review. It states where paid amounts differ from the named benchmarks; it does not state why, and it is not a legal conclusion.) Tj ET
+0.973 0.98 0.988 rg 0.796 0.835 0.882 RG 0.6 w 36 284.4 540 56 re B
+0.122 0.294 0.6 rg 36 284.4 2.4 56 re f
+BT /F2 6.2 Tf 0.122 0.294 0.6 rg 1 0 0 1 46 329.9 Tm (RUN RECEIPT) Tj ET
+BT /F3 10.2 Tf 0.059 0.09 0.165 rg 1 0 0 1 46 317.4 Tm (mlin_run_v1:0656e90e1d7c0ea0) Tj ET
+BT /F1 6.7 Tf 0.2 0.255 0.333 rg 1 0 0 1 283.139 317.4 Tm (27 net claims \267 $62,490.55 gross \267 $31,017.67 above benchmark \(A + B\) \267 release 20261206-01) Tj ET
+BT /F1 6.3 Tf 0.2 0.255 0.333 rg 1 0 0 1 46 307.238 Tm (The receipt is the first 16 hex digits of a SHA-256 hash over the release id, the number of benchmarks loaded, the net claim fingerprints \(NDC or HCPCS code, fill week, quantity, days) Tj ET
+BT /F1 6.3 Tf 0.2 0.255 0.333 rg 1 0 0 1 46 299.338 Tm (supply, DAW code, channel, paid amounts\) and the module totals. It holds no identifier. Scoring the same claims file against the same release on the audit page reproduces the same) Tj ET
+BT /F1 6.3 Tf 0.2 0.255 0.333 rg 1 0 0 1 46 291.438 Tm (receipt; a different receipt means the claims, the release or the totals differ.) Tj ET
+0.392 0.455 0.545 RG 0.6 w 36 262.4 m 202.667 262.4 l S
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 254.4 Tm (ADVISOR) Tj ET
+0.392 0.455 0.545 RG 0.6 w 222.667 262.4 m 389.333 262.4 l S
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 222.667 254.4 Tm (PLAN SPONSOR FIDUCIARY) Tj ET
+0.392 0.455 0.545 RG 0.6 w 409.333 262.4 m 576 262.4 l S
+BT /F2 5.7 Tf 0.392 0.455 0.545 rg 1 0 0 1 409.333 254.4 Tm (DATE REVIEWED) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 66.4 Tm (CMS NADAC: Pharmacy acquisition cost survey, as published by CMS; not your price. FDA shortage records: a fill is excused only when its generic comparators match an FDA record with unavailable) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 59 Tm (status; pharmacy stock is separate from FDA national shortage listings. Source data: U.S. Food and Drug Administration. Source data: Centers for Medicare & Medicaid Services. Not affiliated with or) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 51.6 Tm (endorsed by FDA or CMS.) Tj ET
+0.796 0.835 0.882 RG 0.6 w 36 40 m 576 40 l S
+BT /F2 6.4 Tf 0.2 0.255 0.333 rg 1 0 0 1 451.149 30 Tm (Illustrative synthetic sample \267 Page 5 of 5) Tj ET
+BT /F1 6.4 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 30 Tm (Molecule Lineage \267 Release 20261206-01 \267 mlin_run_v1:0656e90e1d7c0ea0 \267 Zero-PHI local processing) Tj ET
+BT /F1 6 Tf 0.392 0.455 0.545 rg 1 0 0 1 36 21 Tm (Reference benchmark comparison only; not legal, ERISA, or medical advice.) Tj ET
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000000442 00000 n 
+0000000757 00000 n 
+0000000903 00000 n 
+0000018226 00000 n 
+0000018373 00000 n 
+0000043204 00000 n 
+0000043352 00000 n 
+0000048024 00000 n 
+0000048172 00000 n 
+0000066117 00000 n 
+0000066265 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R /Info 6 0 R /ID [<D7474F7A42C80050D159BB4419783DB8> <D7474F7A42C80050D159BB4419783DB8>] >>
+startxref
+77284
+%%EOF
