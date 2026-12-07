@@ -11,7 +11,7 @@ from .integrity import (
 
 SERVER_NAME = "molecule-mcp"
 REGISTRY_SERVER_NAME = "com.moleculelineage/molecule"
-SERVER_VERSION = "0.1.1"
+SERVER_VERSION = "0.1.2"
 COMMERCIAL_ENDPOINT = "https://moleculelineage.com/api/gated/api-manifest.json"
 REMOTE_ENDPOINT = "https://moleculelineage.com/api/mcp"
 

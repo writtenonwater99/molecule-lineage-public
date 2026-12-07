@@ -49,7 +49,7 @@ This repository is the public companion to the hosted service: the open-source M
 | **Server card** | [`/api/mcp/server-card`](https://moleculelineage.com/api/mcp/server-card) |
 | **Authentication** | None for `find_drug`, `resolve_ndc`, `verify_receipt`; optional `Authorization: Bearer mlin_lic_v1...` for commercial tools |
 | **Protocol versions** | `2025-11-25`, `2025-06-18`, `2025-03-26` |
-| **Server info** | `com.moleculelineage/molecule` (`Molecule Lineage`, `v0.1.1`) |
+| **Server info** | `com.moleculelineage/molecule` (`Molecule Lineage`, `v0.1.2`) |
 | **Registry manifest** | [`server.json`](server.json) · [`smithery.yaml`](smithery.yaml) |
 | **Rate limit (keyless)** | `30` requests/minute per IP |
 | **Receipts** | Deterministic `mlin_rcpt_v1.<digest>.<signature>` on every response |

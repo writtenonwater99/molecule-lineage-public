@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import tomllib
 from pathlib import Path
 from typing import Any
 
@@ -8,6 +9,7 @@ import pytest
 from molecule_mcp import (
     REGISTRY_SERVER_NAME,
     REMOTE_ENDPOINT,
+    SERVER_VERSION,
     commitment_hmac,
     verify_receipt,
 )
@@ -191,8 +193,16 @@ def test_cli_verify_receipt_subcommand(
     assert bad["status"] == "payload_mismatch"
 
 
-def test_registry_manifest_and_readme_alignment() -> None:
+def test_registry_manifest_and_readme_alignment(capsys: pytest.CaptureFixture[str]) -> None:
     pkg_root = Path(__file__).resolve().parents[1]
+    pyproject = tomllib.loads((pkg_root / "pyproject.toml").read_text(encoding="utf-8"))
+    assert SERVER_VERSION == "0.1.2"
+    assert pyproject["project"]["version"] == SERVER_VERSION
+    with pytest.raises(SystemExit) as excinfo:
+        main(["--version"])
+    assert excinfo.value.code == 0
+    assert capsys.readouterr().out.strip() == "0.1.2"
+
     manifest = json.loads((pkg_root / "server.json").read_text(encoding="utf-8"))
     assert manifest["name"] == REGISTRY_SERVER_NAME == "com.moleculelineage/molecule"
     assert len(manifest["description"]) <= 100
